@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# TODO(owner): update to the final domain
-Sitemap: https://morinthedream.github.io/ebbly-site/sitemap.xml
+Sitemap: https://ebbly.net/sitemap.xml

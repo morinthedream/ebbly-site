@@ -3,25 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Ebbly – Screen Time Reminders for iPhone</title>
-<meta name="description" content="Ebbly sends screen time reminders on iPhone. Choose which apps to pause and how often, take a breath, then decide whether to keep scrolling or close the app. No account; your data stays on your iPhone.">
-<!-- TODO(owner): confirm final domain; canonical, og:url, og:image, JSON-LD url and sitemap use this provisional base. -->
-<link rel="canonical" href="https://morinthedream.github.io/ebbly-site/">
+<title>Ebbly: Screen Time App for iPhone</title>
+<meta name="description" content="A screen time app for iPhone. Choose an app, set a pause interval, then leave it closed or continue when the pause appears. Free for one app. No account.">
+<link rel="canonical" href="https://ebbly.net/">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#06121C">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ebbly">
-<meta property="og:title" content="Ebbly – Screen Time Reminders for iPhone">
-<meta property="og:description" content="Screen time reminders for iPhone. Choose which apps to pause and how often, take a breath, then decide. No account.">
-<meta property="og:url" content="https://morinthedream.github.io/ebbly-site/">
-<meta property="og:image" content="https://morinthedream.github.io/ebbly-site/assets/og-ebbly.png">
+<meta property="og:title" content="Ebbly: Make time for what matters">
+<meta property="og:description" content="When your chosen apps reach the interval you set, Ebbly gives you a moment to decide. Leave the app closed, or continue when the countdown ends.">
+<meta property="og:url" content="https://ebbly.net/">
+<meta property="og:image" content="https://ebbly.net/assets/og-ebbly.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Ebbly on iPhone: the Take a Breath pause screen and the Today screen on a deep night-blue background.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://morinthedream.github.io/ebbly-site/assets/og-ebbly.png">
+<meta name="twitter:title" content="Ebbly: Make time for what matters">
+<meta name="twitter:description" content="When your chosen apps reach the interval you set, Ebbly gives you a moment to decide. Leave the app closed, or continue when the countdown ends.">
+<meta name="twitter:image" content="https://ebbly.net/assets/og-ebbly.png">
 
 <script type="application/ld+json">
 {
@@ -32,23 +33,25 @@
       "name": "Ebbly",
       "operatingSystem": "iOS",
       "applicationCategory": "LifestyleApplication",
-      "description": "Ebbly adds a calm pause in the apps you choose, then lets you pick Not Now or Open App after a short countdown. No account; data stays on your device.",
+      "description": "Ebbly gives you a moment to decide when your chosen apps reach the interval you set: leave the app closed, or continue when the countdown ends. Free for one app. No account; your Ebbly history stays on your iPhone.",
       "inLanguage": "en",
-      "url": "https://morinthedream.github.io/ebbly-site/"
+      "url": "https://ebbly.net/"
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
         {"@type": "Question", "name": "What happens when the pause appears?",
-         "acceptedAnswer": {"@type": "Answer", "text": "Ebbly interrupts the app you chose once your time is up. Breathe as long as you like, then tap Not Now to step away, or Open App after the short countdown to carry on."}},
-        {"@type": "Question", "name": "Does Ebbly block my apps?",
-         "acceptedAnswer": {"@type": "Answer", "text": "No. It adds a pause and leaves the decision to you."}},
+         "acceptedAnswer": {"@type": "Answer", "text": "During a regular pause, tap Not Now to step away, or tap Open App after the countdown to continue."}},
+        {"@type": "Question", "name": "What happens at my daily limit?",
+         "acceptedAnswer": {"@type": "Answer", "text": "The daily limit blocks access to your selected apps until midnight. If you can still raise the Daily Limit, change it and tap Apply Changes on Today."}},
+        {"@type": "Question", "name": "Does the pause appear every time I open an app?",
+         "acceptedAnswer": {"@type": "Answer", "text": "No. The pause follows accumulated use of your selected apps while they are monitored; it does not appear before every opening."}},
         {"@type": "Question", "name": "Where is my data stored?",
-         "acceptedAnswer": {"@type": "Answer", "text": "On your iPhone. Ebbly needs no account."}},
+         "acceptedAnswer": {"@type": "Answer", "text": "On your iPhone. Ebbly has no account or in-app tracking. You can export your local history or delete it in Data & Privacy."}},
         {"@type": "Question", "name": "Does Ebbly use Screen Time?",
-         "acceptedAnswer": {"@type": "Answer", "text": "Ebbly asks for Apple's Screen Time permission so it can notice when your chosen apps are in use. You can change this in iOS Settings at any time."}},
+         "acceptedAnswer": {"@type": "Answer", "text": "Yes. Ebbly uses Apple's Screen Time access (Family Controls). iOS measures your app use; Ebbly doesn't read it and doesn't send it anywhere. You can revoke access in iOS Settings at any time."}},
         {"@type": "Question", "name": "Is there a Pro version?",
-         "acceptedAnswer": {"@type": "Answer", "text": "Details about Ebbly Pro are shown on the App Store page and inside the app."}},
+         "acceptedAnswer": {"@type": "Answer", "text": "Yes. Free pauses one selected app. Pro can apply pauses to all the apps you pick, with optional Growing Pauses, A Moment Before Opening, Tide and Night shield styles, expanded Insights and Sleep connection. Price and billing period are shown in the App Store listing and in the app."}},
         {"@type": "Question", "name": "Do I need to create an account?",
          "acceptedAnswer": {"@type": "Answer", "text": "No. There is no sign-up, so there is nothing to log in to."}},
         {"@type": "Question", "name": "Can I turn off the Screen Time permission?",
@@ -64,7 +67,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@1,9..144,400&display=swap">
 <link rel="stylesheet" href="styles.css">
-<link rel="preload" as="image" href="assets/screens/breathe.webp" type="image/webp">
+<link rel="preload" as="image" href="assets/screens/left-closed.webp" type="image/webp">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body id="top">
@@ -73,7 +76,7 @@
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <defs>
     <symbol id="i-apple" viewBox="0 0 24 24"><path fill="currentColor" d="M12.15 6.9c-.95 0-2.42-1.08-3.96-1.04-2.04.03-3.91 1.18-4.96 3.01-2.12 3.68-.55 9.1 1.52 12.09 1.01 1.45 2.2 3.09 3.79 3.04 1.52-.07 2.09-.99 3.94-.99 1.83 0 2.35.99 3.96.95 1.64-.03 2.68-1.48 3.68-2.95 1.16-1.69 1.64-3.33 1.66-3.42-.04-.01-3.18-1.22-3.22-4.86-.03-3.04 2.48-4.49 2.6-4.56-1.43-2.09-3.62-2.32-4.39-2.38-2-.16-3.68 1.09-4.62 1.09zm3.38-3.07c.84-1.01 1.4-2.43 1.25-3.83-1.21.05-2.66.8-3.53 1.82-.78.9-1.46 2.34-1.27 3.71 1.34.1 2.71-.69 3.55-1.7"/></symbol>
-    <symbol id="i-logo" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#1B3B8C"/><path d="M10 40c8-10 14 8 22-2s14 8 22-2" fill="none" stroke="#F5EBDA" stroke-width="5" stroke-linecap="round"/><circle cx="32" cy="22" r="6" fill="#E7C98B"/></symbol>
+    <symbol id="i-logo" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#15496B"/><path d="M10 40c8-10 14 8 22-2s14 8 22-2" fill="none" stroke="#F5EBDA" stroke-width="5" stroke-linecap="round"/><circle cx="32" cy="22" r="6" fill="#E7C98B"/></symbol>
     <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor" opacity=".16"/><path d="m7.5 12.3 3 3 6-6.3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
     <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5 20c1-3.6 3.8-5.4 7-5.4s6 1.8 7 5.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="m4 4 16 16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
@@ -110,12 +113,12 @@
       <a href="#how">How it works</a>
       <a href="#pause">The pause</a>
       <a href="#insights">Insights</a>
+      <a href="#choices">Choices</a>
       <a href="#privacy">Privacy</a>
       <a href="#faq">FAQ</a>
-      <a href="#blog">Blog</a>
+      <a href="/blog/">Blog</a>
     </nav>
-    <!-- TODO(owner): replace # with the real App Store URL -->
-    <a class="btn btn--sm" href="#" rel="noopener"><svg aria-hidden="true"><use href="#i-apple"/></svg>Download</a>
+    <a class="btn btn--sm" href="#how">See how it works</a>
     <button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
       <svg class="i-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
       <svg class="i-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
@@ -124,16 +127,18 @@
   <nav class="menu" id="menu" aria-label="Menu">
     <a href="#how">How it works</a>
     <a href="#pause">The pause</a>
+    <a href="#start">Free &amp; Pro</a>
     <a href="#insights">Insights</a>
+    <a href="#choices">See your choices</a>
     <a href="#privacy">Privacy &amp; safety</a>
     <a href="#faq">FAQ</a>
-    <a href="#blog">Blog</a>
+    <a href="/blog/">Blog</a>
   </nav>
 </header>
 
 <div class="dock" id="dock">
-  <!-- TODO(owner): replace # with the real App Store URL -->
-  <a class="btn btn--lg" href="#" rel="noopener"><svg aria-hidden="true"><use href="#i-apple"/></svg>Download on the App Store</a>
+  <!-- TODO(owner): point to the App Store URL when it exists -->
+  <a class="btn btn--lg" href="#start">Start with one app, free</a>
 </div>
 
 <main id="main">
@@ -143,25 +148,35 @@
   <section class="hero" aria-labelledby="hero-h">
     <div class="wrap hero__grid">
       <div class="hero__copy">
-        <span class="badge badge--sea">Screen time reminders for iPhone</span>
-        <h1 id="hero-h" style="margin-top:22px">Break the scroll.<br><em class="serif">Take a breath.</em></h1>
-        <p class="hero__lead">Choose which apps to pause and how often. When a pause begins, take a breath. Then decide whether to keep scrolling or close the app.</p>
+        <p class="hero__eyebrow">For the apps you choose</p>
+        <h1 id="hero-h">Make time for what matters.</h1>
+        <p class="hero__lead">When your chosen apps reach the interval you set, Ebbly gives you a moment to decide. Leave the app closed, or continue when the countdown ends.</p>
         <div class="hero__cta">
-          <!-- TODO(owner): replace # with the real App Store URL -->
-          <a class="btn btn--lg" href="#" rel="noopener"><svg aria-hidden="true"><use href="#i-apple"/></svg>Download on the App Store</a>
-          <a class="see" href="#how">See how it works <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14m0 0-6-6m6 6 6-6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <!-- TODO(owner): point to the App Store URL when it exists; until then this goes to the Free and Pro section -->
+          <a class="btn btn--lg" href="#start">Start with one app, free</a>
+          <a class="btn btn--lg btn--ghost" href="#how">See how it works</a>
         </div>
         <ul class="trust">
           <li><svg aria-hidden="true"><use href="#i-check"/></svg>No account</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Your data stays on your iPhone</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Your Ebbly history stays on this iPhone</li>
           <li><svg aria-hidden="true"><use href="#i-check"/></svg>Built for iPhone</li>
         </ul>
       </div>
 
-      <div class="hero__art" aria-label="Ebbly on iPhone: the Take a Breath pause screen and the Today screen">
-        <div class="phone p-back"><img src="assets/screens/today-ready.webp" width="690" height="1500" alt="Today screen: ready to start, pause interval 15 minutes, daily limit 1 hour, Start Pausing button and a row of earned shells."></div>
+      <div class="hero__art" aria-label="Ebbly on iPhone: the Left Closed result and the Today screen">
+        <div class="phone p-back" role="img" aria-label="Today screen, Example data: Pausing is on, with Pause Every, Pause Length and Daily Limit rules and a Decisions bar of Closed, Continued and Not recorded."><div class="ds ds--sand" aria-hidden="true">
+            <p class="ds-h">Today</p>
+            <div class="ds-card"><svg class="ds-wave" viewBox="0 0 300 70" aria-hidden="true" focusable="false"><rect width="300" height="70" fill="#F3EBDD"/><path d="M0 34C60 26 110 40 170 32S260 24 300 30V70H0Z" fill="#1E4A66"/><path d="M0 44C70 36 120 52 180 44S260 38 300 44" fill="none" stroke="#9DB8C4" stroke-width="1.2" opacity=".7"/><path d="M0 54C60 48 120 62 190 54S260 50 300 56" fill="none" stroke="#9DB8C4" stroke-width="1.2" opacity=".5"/></svg>
+              <p class="ds-t">Pausing is on</p><p class="ds-m">1 app paused</p>
+              <div class="ds-rules"><span>Pause Every</span><span>Pause Length</span><span>Daily Limit</span></div>
+            </div>
+            <div class="ds-card">
+              <p class="ds-t">Your pauses, so far.</p><p class="ds-m">6 of 9 recorded decisions <em>Example</em></p>
+              <div class="ds-bar"><i class="c"></i><i class="k"></i></div><ul class="ds-leg"><li><b class="sw sw--closed"></b>Closed</li><li><b class="sw sw--cont"></b>Continued</li><li><b class="sw sw--none"></b>Not recorded</li></ul>
+            </div>
+            <div class="ds-tabs"><span class="on">Today</span><span>Insights</span><span>Sleep</span><span>Shells</span></div>
+          </div></div>
         <div class="phone p-front"><div class="screen">
-          <img src="assets/screens/breathe.webp" width="690" height="1500" alt="Take a Breath screen: a shell in a breathing ring counting down, with a Not Now button and an Open App button that unlocks after a countdown.">
           <img src="assets/screens/left-closed.webp" width="690" height="1500" alt="Left Closed screen: a green check and the line You paused, breathed, and chose.">
         </div></div>
         <div class="chip c2" aria-hidden="true">
@@ -179,20 +194,22 @@
       <ol>
         <li class="step reveal">
           <span class="step__ic"><svg aria-hidden="true"><use href="#i-apps"/></svg></span>
-          <h3>Choose your apps</h3>
-          <p>Pick the ones that tend to swallow your time, using Apple’s Screen Time picker.</p>
+          <h3>Choose an app</h3>
+          <p>Pick the one that tends to swallow your time, using Apple’s Screen Time picker.</p>
         </li>
         <li class="step reveal">
           <span class="step__ic"><svg aria-hidden="true"><use href="#i-clock"/></svg></span>
-          <h3>Set your rules</h3>
-          <p>Decide how often Ebbly steps in, how long the pause lasts and your daily limit.</p>
+          <h3>Set your pause interval</h3>
+          <p>Pause Every sets when a pause appears. Daily Limit is a separate cap.</p>
         </li>
         <li class="step reveal">
           <span class="step__ic"><svg aria-hidden="true"><use href="#i-breath"/></svg></span>
           <h3>Pause, then choose</h3>
-          <p>Take a breath. Tap Not Now to step away, or Open App once the short countdown ends.</p>
+          <p>When its monitored use reaches that interval, Ebbly shows a pause. Choose Not Now to leave it closed, or continue when the countdown ends.</p>
         </li>
       </ol>
+      <p class="steps__end reveal">A short pause. Then your choice.</p>
+      <p class="fine steps__note reveal">The pause follows accumulated use during monitoring; it does not appear before every opening.</p>
     </div>
   </section>
 
@@ -200,17 +217,61 @@
   <section class="feature" id="pause" aria-labelledby="f1-h">
     <div class="wrap feature__grid">
       <div class="feature__copy reveal">
-        <span class="badge badge--indigo">A moment before opening</span>
-        <h2 id="f1-h">Breathe. <em class="serif">Then choose.</em></h2>
-        <p>When your time is up, the app you picked waits behind a quiet breathing screen. Breathe with the ring, then tap Not Now to step away. Open App unlocks after a short countdown, so opening it is a deliberate choice.</p>
+        <span class="badge badge--indigo">During a regular pause</span>
+        <h2 id="f1-h" tabindex="-1">Two choices, both yours.</h2>
+        <p>Not Now closes the selected app. Continue becomes available after the pause countdown.</p>
+        <p style="margin-top:12px">Continuing is a valid choice too. Ebbly records the choice; it does not score you.</p>
         <ul class="points">
-          <li><svg aria-hidden="true"><use href="#i-breath"/></svg><div><b>A short countdown, not a wall</b><span>Open App appears once the countdown ends. You are never locked out.</span></div></li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg><div><b>Left closed counts</b><span>Each app you leave closed shows up in your day and week reviews.</span></div></li>
+          <li><svg aria-hidden="true"><use href="#i-clock"/></svg><div><b>A separate daily limit</b><span>When you reach it, your selected apps are blocked until midnight. <a href="#faq">See how limits work.</a></span></div></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><div><b>Left Closed and Continued both count</b><span>Your day and week reviews show how often you chose each.</span></div></li>
         </ul>
       </div>
       <div class="feature__art duo reveal" style="--glow:radial-gradient(circle,#2B3FA8,transparent 70%)">
         <div class="phone"><img src="assets/screens/breathe.webp" width="690" height="1500" loading="lazy" alt="Take a Breath pause screen with a breathing ring, a Not Now button and Open App in 30 seconds."></div>
         <div class="phone"><img src="assets/screens/left-closed.webp" width="690" height="1500" loading="lazy" alt="Left Closed screen: a green check and the line You paused, breathed, and chose."></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- START SMALL: Free and Pro (facts from FreeTier.swift / YourPro.swift; no prices) -->
+  <section class="start" id="start" aria-labelledby="start-h">
+    <div class="wrap">
+      <div class="start__head reveal">
+        <span class="badge badge--coral">Free &amp; Pro</span>
+        <h2 id="start-h">Start with one app, free.</h2>
+        <p>Free applies pauses to one selected app. You can keep other picks for Pro. A daily limit is a separate setting from Pause Every.</p>
+        <!-- TODO(owner): point to the App Store URL when it exists -->
+        <a class="btn btn--lg" href="#how">Choose your first app</a>
+      </div>
+      <div class="plans">
+        <article class="plan reveal">
+          <h3>Free</h3>
+          <ul class="ticks">
+            <li>Pause in one chosen app</li>
+            <li>Streaks and shell milestones</li>
+            <li>Yesterday’s Day Review</li>
+          </ul>
+        </article>
+        <article class="plan plan--pro reveal">
+          <h3>Ebbly Pro</h3>
+          <p>Pro covers every app you pick, with optional Growing Pauses, A Moment Before Opening, shield styles, expanded Insights, and Sleep connection.</p>
+          <ul class="ticks">
+            <li>Pauses on all the apps you pick</li>
+            <li>Growing Pauses, if you turn them on</li>
+            <li>A Moment Before Opening, where your iOS version supports it</li>
+            <li>Tide and Night shield styles</li>
+            <li>Expanded Insights: Month view, rhythm and weekly recaps</li>
+            <li>Sleep connection with Apple Health</li>
+          </ul>
+          <!-- TODO(owner): add a price only when it is live on the App Store listing -->
+          <p class="fine">Price and billing period are shown in the App Store listing and in the app.</p>
+          <div class="shell-row" aria-hidden="true">
+            <svg viewBox="0 0 64 64"><use href="#sh-spiral"/></svg>
+            <svg viewBox="0 0 64 64"><use href="#sh-starfish"/></svg>
+            <svg viewBox="0 0 64 64"><use href="#sh-pearl"/></svg>
+            <svg viewBox="0 0 64 64"><use href="#sh-glass"/></svg>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -227,9 +288,16 @@
           <li><svg aria-hidden="true"><use href="#i-chart"/></svg><div><b>Week and month views</b><span>Pauses, choices and your busiest hour, compared with last week.</span></div></li>
           <li><svg aria-hidden="true"><use href="#i-doc"/></svg><div><b>Week in Review</b><span>A few calm story cards you can tap through, and share if you like.</span></div></li>
         </ul>
+        <p class="fine">Screens show Example data.</p>
       </div>
       <div class="feature__art duo reveal" style="--glow:radial-gradient(circle,#1E5A55,transparent 70%)">
-        <div class="phone"><img src="assets/screens/today-limit.webp" width="690" height="1500" loading="lazy" alt="Today screen showing rules Every 15 min, Pause 10 sec, Limit 1 hr, Your Week in Review and Screen Time Today."></div>
+        <div class="phone" role="img" aria-label="Insights screen, Example data: Left closed by day chart and a Decisions bar showing 6 of 9 recorded decisions."><div class="ds ds--sand" aria-hidden="true">
+            <p class="ds-h ds-h--c">Insights</p>
+            <p class="ds-sec">Choices</p>
+            <div class="ds-card"><p class="ds-tag">Example</p><p class="ds-t">Left closed by day</p><p class="ds-m">Count per day</p><svg class="ds-chart" viewBox="0 0 300 100" aria-hidden="true" focusable="false"><g stroke="rgba(16,50,74,.14)"><path d="M0 12H300M0 50H300M0 88H300"/></g><path d="M12 38C40 30 56 28 80 34S120 46 128 38S158 10 170 14S200 40 220 44S244 50 258 66" fill="none" stroke="#1E4A66" stroke-width="2.6" stroke-linecap="round"/><g fill="#1E4A66"><circle cx="12" cy="38" r="3.6"/><circle cx="56" cy="29" r="3.6"/><circle cx="104" cy="42" r="3.6"/><circle cx="170" cy="14" r="3.6"/><circle cx="220" cy="44" r="3.6"/></g><circle cx="258" cy="66" r="5" fill="#FBF8F1" stroke="#1E4A66" stroke-width="2.4"/></svg><div class="ds-ax"><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span><span>M</span><span>T</span></div></div>
+            <div class="ds-card"><p class="ds-t">Decisions</p><p class="ds-m">6 of 9 recorded decisions</p><div class="ds-bar"><i class="c"></i><i class="k"></i></div><ul class="ds-leg"><li><b class="sw sw--closed"></b>Closed</li><li><b class="sw sw--cont"></b>Continued</li><li><b class="sw sw--none"></b>Not recorded</li></ul></div>
+            <div class="ds-tabs"><span>Today</span><span class="on">Insights</span><span>Sleep</span><span>Shells</span></div>
+          </div></div>
         <div class="phone"><img src="assets/screens/insights-b.webp" width="690" height="1500" loading="lazy" alt="Insights screen: Your pauses, your choices, with 93 pauses shown and 65% left closed over seven days."></div>
       </div>
     </div>
@@ -246,6 +314,7 @@
           <li><svg aria-hidden="true"><use href="#i-clock"/></svg><div><b>Busiest hour</b><span>See when pauses show up most, so you know when you need them.</span></div></li>
           <li><svg aria-hidden="true"><use href="#i-doc"/></svg><div><b>One thing to try</b><span>A single gentle suggestion, such as keeping your rules for another week.</span></div></li>
         </ul>
+        <p class="fine">Screens show Example data.</p>
       </div>
       <div class="feature__art duo reveal" style="--glow:radial-gradient(circle,#2A3A7A,transparent 70%)">
         <div class="phone"><img src="assets/screens/busiest-hour.webp" width="690" height="1500" loading="lazy" alt="Your Week story card: Busiest Hour 22:00 to 23:00, with 12 pauses shown in that hour."></div>
@@ -281,13 +350,87 @@
     </div>
   </section>
 
+  <!-- SEE THE CHOICES YOU MADE (Build 35 Insights; all figures are Example data) -->
+  <section class="choices" id="choices" aria-labelledby="choices-h">
+    <div class="wrap">
+      <div class="feature__grid">
+        <div class="feature__copy reveal">
+          <span class="badge badge--sea">Insights</span>
+          <h2 id="choices-h">A record of your pauses, not a promise of time saved.</h2>
+          <p>Review pauses shown and recorded choices: Left Closed or Continued. Unfinished pauses are not a decision. Any sample figures are marked Example data.</p>
+          <ul class="points">
+            <li><svg aria-hidden="true"><use href="#i-wave"/></svg><div><b>Choices by day</b><span>See how many pauses you left closed each day across the week.</span></div></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><div><b>Decisions</b><span>Closed, Continued and Not recorded, with the denominator always visible: X of Y recorded decisions.</span></div></li>
+            <li><svg aria-hidden="true"><use href="#i-chart"/></svg><div><b>What Changed</b><span>Compare Screen Time across completed periods, as shown by iOS.</span></div></li>
+          </ul>
+          <p class="fine">Screens show Example data from a test build.</p>
+        </div>
+        <div class="feature__art reveal" style="--glow:radial-gradient(circle,#1E5A55,transparent 70%)">
+          <div class="phone phone--crop"><img src="assets/screens/insights-overview-b35.webp" width="900" height="1359" loading="lazy" alt="Insights overview, Example data: Your pauses, your choices, the share left closed with its recorded-decisions count, and a month summary with a Week and Month switch."></div>
+        </div>
+      </div>
+
+      <div class="choices__grid">
+        <article class="ccard reveal">
+          <div>
+            <div class="ccard__head"><h3>Choices</h3><span class="ccard__tag">Example data</span></div>
+            <p>Left Closed by day, with a Chart and List switch. Today is marked “so far” until the day ends.</p>
+          </div>
+          <div class="viz" role="img" aria-label="Example chart: Left Closed by day across seven days, Wednesday to Tuesday. The line peaks midweek and dips on Tuesday, marked Today so far. A Chart and List switch sits above the chart.">
+            <div class="viz__tabs" aria-hidden="true"><span class="on">Chart</span><span>List</span></div>
+            <p class="viz__title" aria-hidden="true">Left closed by day</p>
+            <p class="viz__sub" aria-hidden="true">Count per day</p>
+            <svg viewBox="0 0 400 190" aria-hidden="true" focusable="false">
+              <defs><linearGradient id="vfill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7CC4B2" stop-opacity=".28"/><stop offset="1" stop-color="#7CC4B2" stop-opacity="0"/></linearGradient></defs>
+              <g stroke="rgba(255,255,255,.12)" stroke-width="1"><path d="M0 20H400M0 95H400M0 170H400"/></g>
+              <path d="M28 66C60 52 80 48 114 56S160 74 172 62S214 18 228 24S262 64 286 70S324 86 342 112" fill="none" stroke="#7CC4B2" stroke-width="3.5" stroke-linecap="round"/>
+              <path d="M28 66C60 52 80 48 114 56S160 74 172 62S214 18 228 24S262 64 286 70S324 86 342 112V170H28Z" fill="url(#vfill)"/>
+              <g fill="#7CC4B2"><circle cx="28" cy="66" r="5"/><circle cx="86" cy="52" r="5"/><circle cx="144" cy="66" r="5"/><circle cx="286" cy="70" r="5"/><circle cx="314" cy="86" r="5"/></g>
+              <circle cx="228" cy="24" r="7" fill="#E7C98B"/>
+              <circle cx="342" cy="112" r="8" fill="#0A1C2B" stroke="#E7C98B" stroke-width="3"/>
+            </svg>
+            <div class="viz__axis" aria-hidden="true"><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span><span>Mon</span><span>Tue</span></div>
+            <p class="viz__note" aria-hidden="true"><i class="dot dot--gold"></i>Peak day <i class="dot dot--ring"></i>Today (so far)</p>
+          </div>
+        </article>
+        <article class="ccard reveal">
+          <div>
+            <div class="ccard__head"><h3>Decisions</h3><span class="ccard__tag">Example data</span></div>
+            <p>Closed, Continued and Not recorded, beside each day’s summary and Day Review.</p>
+          </div>
+          <div class="viz" role="img" aria-label="Example bar: 6 of 9 recorded decisions. A longer segment for Closed and a shorter hatched segment for Continued. Not recorded is shown separately in the legend. An Open Day Review button sits above.">
+            <span class="viz__btn" aria-hidden="true">Open Day Review</span>
+            <p class="viz__big" aria-hidden="true">6 of 9 <span>recorded decisions</span></p>
+            <div class="vbar" aria-hidden="true"><i class="vbar__closed"></i><i class="vbar__cont"></i></div>
+            <ul class="vlegend" aria-hidden="true"><li><i class="sw sw--closed"></i>Closed</li><li><i class="sw sw--cont"></i>Continued</li><li><i class="sw sw--none"></i>Not recorded</li></ul>
+          </div>
+        </article>
+        <article class="ccard reveal">
+          <div>
+            <div class="ccard__head"><h3>What Changed</h3><span class="ccard__tag">Example data</span></div>
+            <p>A Screen Time Comparison between two completed seven-day periods.</p>
+          </div>
+          <div class="viz" role="img" aria-label="Example comparison: Screen Time for the last seven days beside the previous seven days, drawn as two horizontal bars of similar length. Figures are measured and shown by iOS.">
+            <p class="viz__kicker" aria-hidden="true">Screen Time Comparison</p>
+            <p class="viz__big viz__big--sm" aria-hidden="true">Two completed weeks, side by side</p>
+            <div class="vcmp" aria-hidden="true">
+              <p>Last 7 days</p><div class="vcmp__bar"><i style="width:100%"></i></div>
+              <p>Previous 7 days</p><div class="vcmp__bar vcmp__bar--prev"><i style="width:92%"></i></div>
+            </div>
+            <p class="viz__note viz__note--plain" aria-hidden="true">Measured and shown by iOS.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <!-- PRIVACY & SAFETY -->
   <section class="safety" id="privacy" aria-labelledby="sf-h">
     <div class="wrap">
       <div class="safety__head reveal">
         <span class="badge badge--sea">Privacy &amp; safety</span>
-        <h2 id="sf-h">Private by design</h2>
-        <p>Your pauses stay on this iPhone. No account, no sign-up, and your settings, choices and reviews live on your device.</p>
+        <h2 id="sf-h">Your Ebbly history stays on this iPhone.</h2>
+        <p>Ebbly has no account or in-app tracking. Your local history can be exported by you or deleted in Data &amp; Privacy. Exporting or sharing is your choice.</p>
       </div>
 
       <div class="flow reveal" role="group" aria-label="Where your data lives: on your iPhone, with no Ebbly account">
@@ -300,7 +443,7 @@
         <div class="node node--device">
           <span class="lock"><svg aria-hidden="true"><use href="#i-lock"/></svg></span>
           <b>Your iPhone</b>
-          <span class="node__sub">Everything stays here</span>
+          <span class="node__sub">Your Ebbly history lives here</span>
           <ul class="tags">
             <li><svg aria-hidden="true"><use href="#i-check"/></svg>Your rules</li>
             <li><svg aria-hidden="true"><use href="#i-check"/></svg>Pauses</li>
@@ -320,38 +463,18 @@
 
       <div class="safe-grid">
         <article class="sc reveal"><span class="sc__ic"><svg aria-hidden="true"><use href="#i-user"/></svg></span><div><h3>No account</h3><p>Open the app and start. There is nothing to register, so no login to protect or forget.</p></div></article>
-        <article class="sc reveal"><span class="sc__ic"><svg aria-hidden="true"><use href="#i-phone"/></svg></span><div><h3>Stored on your iPhone</h3><p>Your rules, pauses, choices and reviews are kept on your device.</p></div></article>
-        <article class="sc reveal"><span class="sc__ic"><svg aria-hidden="true"><use href="#i-shield"/></svg></span><div><h3>You hold the permission</h3><p>Ebbly asks for Apple’s Screen Time permission so it can notice when your chosen apps are in use. Change it in iOS Settings at any time.</p></div></article>
-        <article class="sc reveal"><span class="sc__ic"><svg aria-hidden="true"><use href="#i-doc"/></svg></span><div><h3>Plain-language policy</h3><p>Read exactly what Ebbly does in the <a href="https://morinthedream.github.io/ebbly-site/privacy.html">Privacy Policy</a>, or ask us on the <a href="https://morinthedream.github.io/ebbly-site/support.html">Support page</a>.</p></div></article>
+        <article class="sc reveal"><span class="sc__ic"><svg aria-hidden="true"><use href="#i-phone"/></svg></span><div><h3>Stored on your iPhone</h3><p>Your rules, pauses, choices and reviews are kept on your device. Export them or delete them in Data &amp; Privacy.</p></div></article>
+        <article class="sc reveal"><span class="sc__ic"><svg aria-hidden="true"><use href="#i-shield"/></svg></span><div><h3>You hold the permission</h3><p>Ebbly uses Apple’s Screen Time access. iOS measures your app use; Ebbly doesn’t read it and doesn’t send it anywhere. Revoke access in iOS Settings at any time.</p></div></article>
+        <article class="sc reveal"><span class="sc__ic"><svg aria-hidden="true"><use href="#i-doc"/></svg></span><div><h3>Plain-language policy</h3><p>Read exactly what Ebbly does in the <a href="/privacy">Privacy Policy</a>, or ask us on the <a href="/support">Support page</a>.</p></div></article>
       </div>
 
-      <!-- TODO(owner): confirm exact Screen Time permission wording -->
       <div class="perm reveal">
         <h3>What Ebbly asks for</h3>
         <ol>
-          <li><div><b>Allow Screen Time</b><span>One Apple permission, so Ebbly can notice when your chosen apps are in use.</span></div></li>
+          <li><div><b>Allow Screen Time</b><span>One Apple permission (Screen Time access), so Ebbly can pause the apps you pick.</span></div></li>
           <li><div><b>Choose your apps</b><span>Only the apps you pick get a pause. Edit the list any time.</span></div></li>
           <li><div><b>Change your mind</b><span>Switch pausing off in the app, or change the permission in iOS Settings.</span></div></li>
         </ol>
-      </div>
-    </div>
-  </section>
-
-  <!-- PRO -->
-  <section class="pro" aria-labelledby="pro-h">
-    <div class="wrap">
-      <div class="pro__card reveal">
-        <div>
-          <h2 id="pro-h">Ebbly Pro</h2>
-          <!-- TODO(owner): confirm Pro scope, wording and whether to show a price -->
-          <p style="margin-top:12px">Want more from your pauses? See what Pro includes on the App Store page and inside the app.</p>
-        </div>
-        <div class="shell-row" aria-hidden="true">
-          <svg viewBox="0 0 64 64"><use href="#sh-spiral"/></svg>
-          <svg viewBox="0 0 64 64"><use href="#sh-starfish"/></svg>
-          <svg viewBox="0 0 64 64"><use href="#sh-pearl"/></svg>
-          <svg viewBox="0 0 64 64"><use href="#sh-glass"/></svg>
-        </div>
       </div>
     </div>
   </section>
@@ -365,53 +488,20 @@
         <p>Short reads about screen time, attention and building calmer habits.</p>
       </div>
 
-      <div class="posts__grid" id="postGrid"></div>
-      <p class="posts__note reveal">More articles are on the way.</p>
-
-      <!--
-        HOW TO ADD AN ARTICLE (everything stays in this file)
-        1. Copy one <article class="post-src" ...> block below and paste it ABOVE the others (newest first).
-           The first article is shown as the big card.
-        2. Change: id (must start with "post-", unique, no spaces), data-title, data-tag, data-date (YYYY-MM-DD),
-           data-date-text, data-read, data-excerpt, data-c1 / data-c2 (cover colours),
-           data-icon (sh-glass, sh-starfish, sh-pearl or sh-spiral).
-        3. Write the article inside <div class="prose">. Supported: h2 h3 p ul ol blockquote strong em a code hr,
-           <figure><img src="assets/blog/x.webp" width="1200" height="675" alt="..." loading="lazy"><figcaption>..</figcaption></figure>,
-           <div class="callout"><b>Title</b>Short note</div>
-        The card and the reader are built automatically. Direct link to an article: https://your-site/#post-your-id
-        Images go in assets/blog/ (WebP, 1200 px wide, always add alt text).
-      -->
-      <div class="post-sources" id="posts">
-
-        <article class="post-src" id="post-why-a-pause-not-a-block"
-          data-title="Why Ebbly adds a pause, not a block"
-          data-tag="Idea" data-date="2026-12-05" data-date-text="5 December 2026" data-read="2 min read"
-          data-excerpt="A short look at the idea behind Ebbly: a calm moment before you open an app, and a choice that stays yours."
-          data-c1="#2B3FA8" data-c2="#1E5A55" data-icon="sh-glass">
-          <!-- SAMPLE ARTICLE, written from facts already on this page. Edit, replace or delete it. -->
-          <div class="prose">
-            <h2>The missing beat</h2>
-            <p>Most feeds are built to keep going. Nothing in them ever says “that’s enough”, so one more scroll turns into the next one, and the minutes are gone before you notice.</p>
-            <p>Ebbly adds the missing beat. You choose the apps that tend to swallow your time, and when your time is up, a quiet breathing screen appears first.</p>
-
-            <h2>A pause, not a wall</h2>
-            <p>Ebbly does not block your apps. On the breathing screen you can take a breath, then tap <strong>Not Now</strong> to step away. <strong>Open App</strong> unlocks after a short countdown, so opening the app becomes a deliberate choice instead of a reflex.</p>
-            <blockquote>The decision stays yours. Ebbly only makes sure you actually make it.</blockquote>
-
-            <h2>Left closed counts</h2>
-            <p>Every time you leave an app closed, it shows up in your day and week reviews. The reviews describe patterns, such as your busiest hour or how many pauses ended with the app left closed, instead of handing out grades.</p>
-            <ul>
-              <li>Counted days build a streak, and streaks earn shells.</li>
-              <li>Rest days keep the streak going.</li>
-              <li>Bedtime Mode pauses a little longer after dark.</li>
-            </ul>
-
-            <h2>Kept simple</h2>
-            <p>There is no account to create. Your rules, pauses, choices and reviews stay on your iPhone, and Ebbly asks for one permission: Apple’s Screen Time, which you can change in iOS Settings at any time.</p>
+      <div class="posts__grid" id="postGrid">
+        <article class="post post--feature reveal">
+          <div class="post__cover" aria-hidden="true" style="--c1:#2B3FA8;--c2:#1E5A55">
+            <svg viewBox="0 0 64 64" aria-hidden="true"><use href="#sh-glass"/></svg>
+          </div>
+          <div class="post__body">
+            <div class="post__meta"><span class="tag">Idea</span><time datetime="2026-12-05">5 December 2026</time><span>2 min read</span></div>
+            <h3><a href="/blog/how-pauses-and-daily-limits-work">How pauses and daily limits work in Ebbly</a></h3>
+            <p>A short look at the idea behind Ebbly: the pause interval you set and the choices you make when Ebbly steps in.</p>
+            <span class="post__more">Read article <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></span>
           </div>
         </article>
-
       </div>
+      <div class="posts__more reveal"><a class="see" href="/blog/">All blog articles <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
     </div>
   </section>
 
@@ -420,11 +510,12 @@
     <div class="wrap">
       <h2 id="faq-h" class="reveal">Frequently asked questions</h2>
       <div class="faq__list">
-        <details class="reveal"><summary>What happens when the pause appears?</summary><p>Ebbly interrupts the app you chose once your time is up. Breathe as long as you like, then tap Not Now to step away, or Open App after the short countdown to carry on.</p></details>
-        <details class="reveal"><summary>Does Ebbly block my apps?</summary><p>No. It adds a pause and leaves the decision to you.</p></details>
-        <details class="reveal"><summary>Where is my data stored?</summary><p>On your iPhone. Ebbly needs no account.</p></details>
-        <details class="reveal"><summary>Does Ebbly use Screen Time?</summary><p>Ebbly asks for Apple’s Screen Time permission so it can notice when your chosen apps are in use. You can change this in iOS Settings at any time.</p></details>
-        <details class="reveal"><summary>Is there a Pro version?</summary><p>Details about Ebbly Pro are shown on the App Store page and inside the app.</p></details>
+        <details class="reveal"><summary>What happens when the pause appears?</summary><p>During a regular pause, tap Not Now to step away, or tap Open App after the countdown to continue.</p></details>
+        <details class="reveal"><summary>What happens at my daily limit?</summary><p>The daily limit blocks access to your selected apps until midnight. If you can still raise the Daily Limit, change it and tap Apply Changes on Today.</p></details>
+        <details class="reveal"><summary>Does the pause appear every time I open an app?</summary><p>No. The pause follows accumulated use of your selected apps while they are monitored; it does not appear before every opening.</p></details>
+        <details class="reveal"><summary>Where is my data stored?</summary><p>On your iPhone. Ebbly has no account or in-app tracking. You can export your local history or delete it in Data &amp; Privacy. See the <a href="/privacy">Privacy Policy</a>.</p></details>
+        <details class="reveal"><summary>Does Ebbly use Screen Time?</summary><p>Yes. Ebbly uses Apple’s Screen Time access (Family Controls). iOS measures your app use; Ebbly doesn’t read it and doesn’t send it anywhere. You can revoke access in iOS Settings at any time.</p></details>
+        <details class="reveal"><summary>Is there a Pro version?</summary><p>Yes. Free pauses one selected app. Pro can apply pauses to all the apps you pick, with optional Growing Pauses, A Moment Before Opening, Tide and Night shield styles, expanded Insights and Sleep connection. Price and billing period are shown in the App Store listing and in the app.</p></details>
         <details class="reveal"><summary>Do I need to create an account?</summary><p>No. There is no sign-up, so there is nothing to log in to.</p></details>
         <details class="reveal"><summary>Can I turn off the Screen Time permission?</summary><p>Yes. You can change it in iOS Settings at any time. Without it, Ebbly cannot notice when your chosen apps are in use.</p></details>
         <details class="reveal"><summary>How do I cancel?</summary><p>If you subscribe, manage or cancel it in iOS: Settings, your name, Subscriptions.</p></details>
@@ -436,14 +527,23 @@
   <section class="final" aria-labelledby="final-h">
     <div class="wrap">
       <div class="final__card reveal">
-        <h2 id="final-h">Give the scroll <em class="serif">a pause.</em></h2>
-        <p>One breath between you and the feed. Made for iPhone.</p>
-        <!-- TODO(owner): replace # with the real App Store URL -->
-        <a class="btn btn--lg" href="#" rel="noopener"><svg aria-hidden="true"><use href="#i-apple"/></svg>Download on the App Store</a>
+        <h2 id="final-h">Choose one app. Set your interval.</h2>
+        <p>See how the pause feels.</p>
+        <!-- TODO(owner): point to the App Store URL when it exists -->
+        <a class="btn btn--lg" href="#start">Start with one app, free</a>
         <div class="final__phones" aria-hidden="true">
-          <div class="phone"><img src="assets/screens/today-streak.webp" width="690" height="1500" loading="lazy" alt=""></div>
+          <div class="phone"><div class="ds ds--night" aria-hidden="true">
+            <p class="ds-brand">Ebbly</p>
+            <p class="ds-nt">Left Closed</p><p class="ds-ns">You paused, breathed, and chose.</p>
+            <div class="ds-ring"><i></i></div>
+            <span class="ds-done">Done</span>
+          </div></div>
           <div class="phone"><img src="assets/screens/breathe.webp" width="690" height="1500" loading="lazy" alt=""></div>
-          <div class="phone"><img src="assets/screens/for-you.webp" width="690" height="1500" loading="lazy" alt=""></div>
+          <div class="phone"><div class="ds ds--sand" aria-hidden="true">
+            <p class="ds-h ds-h--c">Insights</p>
+            <div class="ds-card"><p class="ds-tag">Example</p><p class="ds-t">Left closed by day</p><p class="ds-m">Count per day</p><svg class="ds-chart" viewBox="0 0 300 100" aria-hidden="true" focusable="false"><g stroke="rgba(16,50,74,.14)"><path d="M0 12H300M0 50H300M0 88H300"/></g><path d="M12 38C40 30 56 28 80 34S120 46 128 38S158 10 170 14S200 40 220 44S244 50 258 66" fill="none" stroke="#1E4A66" stroke-width="2.6" stroke-linecap="round"/><g fill="#1E4A66"><circle cx="12" cy="38" r="3.6"/><circle cx="56" cy="29" r="3.6"/><circle cx="104" cy="42" r="3.6"/><circle cx="170" cy="14" r="3.6"/><circle cx="220" cy="44" r="3.6"/></g><circle cx="258" cy="66" r="5" fill="#FBF8F1" stroke="#1E4A66" stroke-width="2.4"/></svg><div class="ds-ax"><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span><span>M</span><span>T</span></div></div>
+            <div class="ds-card"><p class="ds-t">Decisions</p><p class="ds-m">6 of 9 recorded decisions</p><div class="ds-bar"><i class="c"></i><i class="k"></i></div><ul class="ds-leg"><li><b class="sw sw--closed"></b>Closed</li><li><b class="sw sw--cont"></b>Continued</li><li><b class="sw sw--none"></b>Not recorded</li></ul></div>
+          </div></div>
         </div>
       </div>
     </div>
@@ -455,10 +555,10 @@
     <div class="foot__row">
       <a class="brand" href="#top" aria-label="Ebbly, back to top"><svg aria-hidden="true"><use href="#i-logo"/></svg><span>Ebbly</span></a>
       <nav aria-label="Legal and help">
-        <a href="https://morinthedream.github.io/ebbly-site/privacy.html">Privacy Policy</a>
-        <a href="https://morinthedream.github.io/ebbly-site/support.html">Support</a>
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/support">Support</a>
         <a href="#faq">FAQ</a>
-        <a href="#blog">Blog</a>
+        <a href="/blog/">Blog</a>
         <a href="#top">Back to top</a>
       </nav>
     </div>
@@ -466,31 +566,12 @@
   </div>
 </footer>
 
-<div class="reader" id="reader" role="dialog" aria-modal="true" aria-labelledby="readerTitle" aria-hidden="true">
-  <div class="reader__panel">
-    <div class="reader__bar">
-      <span class="reader__brand"><svg aria-hidden="true"><use href="#i-logo"/></svg>Ebbly Blog</span>
-      <button class="btn btn--sm btn--ghost" id="readerClose" type="button"><svg aria-hidden="true"><use href="#i-x"/></svg>Close</button>
-      <div class="reader__prog" id="readerProg" aria-hidden="true"></div>
-    </div>
-    <article class="reader__body">
-      <div class="post__meta" id="readerMeta"></div>
-      <h1 id="readerTitle"></h1>
-      <p class="reader__lead" id="readerLead"></p>
-      <div class="reader__cover" id="readerCover" role="img" aria-label="Decorative cover"><svg viewBox="0 0 64 64" aria-hidden="true"><use id="readerIcon" href="#sh-glass"/></svg></div>
-      <div class="prose" id="readerProse"></div>
-      <div class="reader__cta">
-        <h2>Try a calmer pause</h2>
-        <p>Ebbly adds a short breath before the apps you choose. No account needed.</p>
-        <!-- TODO(owner): replace # with the real App Store URL -->
-        <a class="btn btn--lg" href="#" rel="noopener"><svg aria-hidden="true"><use href="#i-apple"/></svg>Download on the App Store</a>
-      </div>
-    </article>
-  </div>
-</div>
-
 <script>
 (() => {
+  if (location.hash === '#post-why-a-pause-not-a-block') {
+    location.replace('/blog/how-pauses-and-daily-limits-work');
+    return;
+  }
   const root = document.documentElement;
   const nav = document.getElementById('nav');
   const btn = document.getElementById('menuBtn');
@@ -505,6 +586,7 @@
   btn.addEventListener('click', () => setMenu(btn.getAttribute('aria-expanded') !== 'true'));
   menu.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
   addEventListener('resize', () => { if (innerWidth >= 880) setMenu(false); });
+  addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
 
   let finalVisible = false, ticking = false;
   const update = () => {
@@ -517,104 +599,8 @@
   addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, {passive:true});
   update();
 
-  /* ---------------- Blog: cards + reader (all on this page) ---------------- */
-  const SVG = 'http://www.w3.org/2000/svg';
-  const mk = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; };
-  const icon = (id, cls) => {
-    const svg = document.createElementNS(SVG, 'svg'); svg.setAttribute('viewBox', '0 0 64 64'); svg.setAttribute('aria-hidden', 'true');
-    if (cls) svg.setAttribute('class', cls);
-    const use = document.createElementNS(SVG, 'use'); use.setAttribute('href', '#' + id); svg.appendChild(use); return svg;
-  };
-  const metaNodes = (d) => {
-    const t = mk('time', '', d.dateText); t.setAttribute('datetime', d.date);
-    return [mk('span', 'tag', d.tag), t, mk('span', '', d.read)];
-  };
-  const sources = [...document.querySelectorAll('#posts .post-src')];
-  const grid = document.getElementById('postGrid');
-  sources.forEach((src, i) => {
-    const d = src.dataset;
-    const card = mk('article', 'post reveal' + (i === 0 ? ' post--feature' : ''));
-    const cover = mk('div', 'post__cover');
-    cover.setAttribute('aria-hidden', 'true');
-    cover.style.setProperty('--c1', d.c1 || '#2B3FA8'); cover.style.setProperty('--c2', d.c2 || '#1E5A55');
-    cover.appendChild(icon(d.icon || 'sh-glass'));
-    const body = mk('div', 'post__body');
-    const meta = mk('div', 'post__meta'); metaNodes(d).forEach(n => meta.appendChild(n));
-    const h = mk('h3'); const link = mk('a', '', d.title); link.href = '#' + src.id; h.appendChild(link);
-    const more = mk('span', 'post__more', 'Read article ');
-    const arrow = document.createElementNS(SVG, 'svg'); arrow.setAttribute('viewBox', '0 0 24 24'); arrow.setAttribute('aria-hidden', 'true');
-    const au = document.createElementNS(SVG, 'use'); au.setAttribute('href', '#i-arrow'); arrow.appendChild(au); more.appendChild(arrow);
-    body.append(meta, h, mk('p', '', d.excerpt), more);
-    card.append(cover, body); grid.appendChild(card);
-  });
-
-  if (sources.length) {
-    const ld = document.createElement('script'); ld.type = 'application/ld+json';
-    const base = location.origin && location.origin !== 'null' ? location.origin + location.pathname : '';
-    ld.textContent = JSON.stringify({
-      '@context': 'https://schema.org', '@type': 'Blog', name: 'Ebbly Blog', url: base + '#blog',
-      blogPost: sources.map(x => ({'@type': 'BlogPosting', headline: x.dataset.title, description: x.dataset.excerpt,
-        datePublished: x.dataset.date, url: base + '#' + x.id, author: {'@type': 'Organization', name: 'Ebbly'}}))
-    });
-    document.head.appendChild(ld);
-  }
-  const reader = document.getElementById('reader');
-  const rClose = document.getElementById('readerClose');
-  const rProg = document.getElementById('readerProg');
-  const rMeta = document.getElementById('readerMeta');
-  const inertEls = ['main', '#nav', '.foot', '#dock'].map(q => document.querySelector(q)).filter(Boolean);
-  const baseTitle = document.title;
-  let lastFocus = null, isOpen = false, pushed = false, ready = false;
-
-  const show = (src) => {
-    const d = src.dataset;
-    rMeta.replaceChildren(...metaNodes(d));
-    document.getElementById('readerTitle').textContent = d.title;
-    document.getElementById('readerLead').textContent = d.excerpt;
-    const cover = document.getElementById('readerCover');
-    cover.style.setProperty('--c1', d.c1 || '#2B3FA8'); cover.style.setProperty('--c2', d.c2 || '#1E5A55');
-    document.getElementById('readerIcon').setAttribute('href', '#' + (d.icon || 'sh-glass'));
-    document.getElementById('readerProse').innerHTML = src.querySelector('.prose').innerHTML;
-    document.title = d.title + ' – Ebbly';
-    reader.scrollTop = 0; rProg.style.transform = 'scaleX(0)';
-    if (!isOpen) {
-      lastFocus = document.activeElement; isOpen = true; pushed = ready;
-      inertEls.forEach(el => el.inert = true);
-      root.classList.add('lock');
-      reader.classList.add('open'); reader.setAttribute('aria-hidden', 'false');
-      rClose.focus({preventScroll:true});
-    }
-  };
-  const hide = () => {
-    if (!isOpen) return;
-    isOpen = false;
-    reader.classList.remove('open'); reader.setAttribute('aria-hidden', 'true');
-    root.classList.remove('lock');
-    inertEls.forEach(el => el.inert = false);
-    document.title = baseTitle;
-    if (lastFocus && lastFocus.focus) lastFocus.focus({preventScroll:true});
-  };
-  const route = () => {
-    const id = decodeURIComponent(location.hash.slice(1));
-    const src = id.startsWith('post-') && sources.find(x => x.id === id);
-    src ? show(src) : hide();
-  };
-  const closeReader = () => {
-    if (pushed) { pushed = false; history.back(); }
-    else { history.replaceState(null, '', '#blog'); hide(); }
-  };
-  rClose.addEventListener('click', closeReader);
-  reader.addEventListener('click', e => { if (e.target === reader) closeReader(); });
-  addEventListener('keydown', e => { if (e.key === 'Escape') { if (isOpen) closeReader(); else setMenu(false); } });
-  reader.addEventListener('scroll', () => {
-    const max = reader.scrollHeight - reader.clientHeight;
-    rProg.style.transform = 'scaleX(' + (max > 0 ? Math.min(reader.scrollTop / max, 1) : 0) + ')';
-  }, {passive:true});
-  addEventListener('hashchange', route);
-  route(); ready = true;
-
   /* ---------------- Reveal + stagger ---------------- */
-  ['.steps ol', '.safe-grid', '.faq__list', '.rcards', '.perm ol', '.points', '.trust', '.posts__grid'].forEach(sel => {
+  ['.steps ol', '.safe-grid', '.faq__list', '.rcards', '.choices__grid', '.perm ol', '.points', '.trust', '.posts__grid', '.plans', '.ticks'].forEach(sel => {
     document.querySelectorAll(sel).forEach(group => {
       [...group.children].forEach((el, i) => {
         el.classList.add('reveal');

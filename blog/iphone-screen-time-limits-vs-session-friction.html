@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>iPhone Screen Time limits versus session friction – Ebbly Blog</title>
+<meta name="description" content="App Limits, Downtime or session friction? Compare how each iPhone tool works, where it fails, and how to combine them to curb doomscrolling.">
+<link rel="canonical" href="https://ebbly.net/blog/iphone-screen-time-limits-vs-session-friction">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#F6F0E6">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Ebbly">
+<meta property="og:title" content="iPhone Screen Time limits versus session friction">
+<meta property="og:description" content="App Limits, Downtime or session friction? Compare how each iPhone tool works, where it fails, and how to combine them to curb doomscrolling.">
+<meta property="og:url" content="https://ebbly.net/blog/iphone-screen-time-limits-vs-session-friction">
+<meta property="og:image" content="https://ebbly.net/assets/blog/a4-hero.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "iPhone Screen Time limits versus session friction",
+  "description": "App Limits, Downtime or session friction? Compare how each iPhone tool works, where it fails, and how to combine them to curb doomscrolling.",
+  "datePublished": "2026-12-08",
+  "dateModified": "2026-12-08",
+  "url": "https://ebbly.net/blog/iphone-screen-time-limits-vs-session-friction",
+  "author": {
+    "@type": "Organization",
+    "name": "Ebbly"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Ebbly",
+    "url": "https://ebbly.net"
+  },
+  "image": "https://ebbly.net/assets/blog/a4-hero.png",
+  "mainEntityOfPage": "https://ebbly.net/blog/iphone-screen-time-limits-vs-session-friction"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can you bypass iPhone Screen Time limits?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, with one tap on most App Limits screens."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is session friction?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A pause that appears after continuous app use."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Downtime or App Limits better for sleep?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Downtime, because it works by time of day."
+      }
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@1,9..144,400&display=swap">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/blog/article.css">
+<link rel="stylesheet" href="/light.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Ebbly", "item": "https://ebbly.net/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://ebbly.net/blog/"}, {"@type": "ListItem", "position": 3, "name": "iPhone Screen Time limits versus session friction", "item": "https://ebbly.net/blog/iphone-screen-time-limits-vs-session-friction"}]}</script>
+</head>
+<body id="top">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-logo" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#15496B"/><path d="M10 40c8-10 14 8 22-2s14 8 22-2" fill="none" stroke="#F5EBDA" stroke-width="5" stroke-linecap="round"/><circle cx="32" cy="22" r="6" fill="#E7C98B"/></symbol>
+    <symbol id="sh-glass" viewBox="0 0 64 64"><path d="M12 36C8 20 24 8 40 13 55 19 57 40 45 51 32 59 17 53 12 36Z" fill="#9CC9B8"/><path d="M22 22C27 17 35 17 40 20" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity=".6"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top is-scrolled" id="nav">
+  <div class="top__bar">
+    <a class="brand" href="/" aria-label="Ebbly home">
+      <svg aria-hidden="true"><use href="#i-logo"/></svg>
+      <span>Ebbly</span>
+    </a>
+    <nav class="top__nav" aria-label="Sections">
+      <a href="/#how">How it works</a>
+      <a href="/#pause">The pause</a>
+      <a href="/#choices">Choices</a>
+      <a href="/#privacy">Privacy</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/blog/" aria-current="page">Blog</a>
+    </nav>
+    <a class="btn btn--sm" href="/#pause">See how it works</a>
+    <button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+      <svg class="i-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <svg class="i-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+    </button>
+  </div>
+  <nav class="menu" id="menu" aria-label="Menu">
+    <a href="/#how">How it works</a>
+    <a href="/#pause">The pause</a>
+    <a href="/#choices">See your choices</a>
+    <a href="/#privacy">Privacy &amp; safety</a>
+    <a href="/#faq">FAQ</a>
+    <a href="/blog/">Blog</a>
+  </nav>
+</header>
+
+<main id="main" class="page-main">
+  <div class="ambient" aria-hidden="true"></div>
+  <div class="wrap">
+    <article class="article-wrap">
+      <a class="crumb" href="/blog/">← All blog articles</a>
+      <div class="post__meta"><span class="tag">Screen Time</span><time datetime="2026-12-08">8 December 2026</time><span>2 min read</span></div>
+      <h1>iPhone Screen Time limits versus session friction</h1>
+      <p class="reader__lead">App Limits, Downtime and a pause screen compared, with what each one is good for.</p>
+      <img class="art-hero" src="/assets/blog/a4-hero.png" alt="Title card: iPhone Screen Time limits versus session friction, next to an Ebbly pause intro screen" width="1200" height="630">
+
+      <div class="prose">
+        <p>Many iPhone users set a strict daily limit, then bypass it the first time it gets in the way. Some limits offer an Ignore Limit option, depending on the limit and your settings. The tools are not equal. Each one answers a different question, and knowing which is which helps you pick the right one.</p>
+        <h2>Three controls compared</h2>
+        <div class="tbl"><table><thead><tr><th scope="col">Control</th><th scope="col">What it does</th><th scope="col">Best for</th><th scope="col">Common failure</th></tr></thead><tbody><tr><td><strong>App Limits</strong> (Screen Time)</td><td>Caps total minutes per day</td><td>Total daily use</td><td>Ignores <em>when</em> you scroll, and is easy to bypass</td></tr><tr><td><strong>Downtime</strong></td><td>Blocks apps during set hours</td><td>Protecting sleep or work</td><td>Feels rigid, so people switch it off</td></tr><tr><td><strong>Session friction</strong> (such as Ebbly)</td><td>Pauses you after continuous use</td><td>Breaking automatic scrolling</td><td>Needs setup and commitment</td></tr></tbody></table></div>
+        <h2>What iOS gives you</h2>
+        <p>Open <strong>Settings &gt; Screen Time</strong>:</p>
+        <ul><li><strong>App Limits</strong> set a daily allowance for a category or app. When time runs out, a screen blocks it. Depending on the limit and your settings, that screen may offer options such as “Ignore Limit” or “One More Minute”.</li><li><strong>Downtime</strong> blocks apps during set hours. <strong>Always Allowed</strong> keeps Phone, Messages and Maps available.</li><li><strong>Content &amp; Privacy Restrictions</strong> are the main parental controls. They use a separate passcode.</li></ul>
+        <h2>Where session friction fits</h2>
+        <p>Daily limits ask how much. Downtime asks when. Session friction asks how long you have been scrolling right now.</p>
+        <p>Infinite scroll removes natural stopping points. A friction tool brings one back. After a set interval of use, a pause screen appears. In Ebbly, you pick Not Now to leave the app closed, or Continue to keep going on purpose. Ebbly uses Apple’s Screen Time API (FamilyControls, ManagedSettings and DeviceActivity). It also has a separate daily limit that resets at local midnight, and it keeps your decisions in daily, weekly and monthly reviews.</p>
+        <figure><img src="/assets/blog/a4-ebbly-screens.png" alt="Five Ebbly iPhone screens: pause intro, Left Closed, Insights, Sleep with Bedtime Mode, and Week in review" width="1300" height="780" loading="lazy"><figcaption>Ebbly screens: the pause, the choice and the reviews.</figcaption></figure>
+        <p class="disclose">Disclosure: Ebbly is our app, so weigh this section with that in mind.</p>
+        <h2>Check privacy before you install</h2>
+        <p>Before adding any wellbeing app that uses Screen Time, check that it:</p>
+        <ul><li>keeps your usage data on your device</li><li>does not require an account</li><li>lets you export or delete your own data</li><li>does not read message text, browsing history or app content</li></ul>
+        <p>Ebbly stores data on your device, needs no account, and lets you export or delete your data. Its <a href="/privacy">privacy policy</a> has the details.</p>
+        <p>Use Downtime to protect your sleep window and session friction to interrupt scrolling loops inside the hours you stay awake.</p>
+
+        <h2>Related reading</h2>
+        <ul><li><a href="/blog/stop-scrolling-before-bed-iphone">How to stop scrolling before bed on iPhone in seven nights</a></li><li><a href="/blog/teen-phone-boundaries-10pm">How to set a 10 p.m. phone boundary for your teen</a></li><li><a href="/blog/how-pauses-and-daily-limits-work">How pauses and daily limits work in Ebbly</a></li><li><a href="/blog/technology-to-reduce-screen-time">Technology to reduce screen time that actually works</a></li></ul>
+
+        <h2>Common questions</h2>
+        <div class="qa"><details><summary>Can you bypass iPhone Screen Time limits?</summary><p>Yes, with one tap on most App Limits screens.</p></details><details><summary>What is session friction?</summary><p>A pause that appears after continuous app use.</p></details><details><summary>Is Downtime or App Limits better for sleep?</summary><p>Downtime, because it works by time of day.</p></details></div>
+      </div>
+
+      <aside class="related-guides" aria-labelledby="rg-h">
+        <h2 id="rg-h">More on iPhone Screen Time and pause tools</h2>
+        <ul>
+          <li><b>Fix it:</b> <a href="/blog/iphone-screen-time-limit-not-working">Six settings to check when a limit is ignored or miscounts</a></li>
+          <li><b>Evidence:</b> <a href="/blog/screen-time-limits-dont-work">What trials and friction studies show about limits</a></li>
+          <li><b>Tools:</b> <a href="/blog/technology-to-reduce-screen-time">What field experiments found on limits, grayscale, blockers and pauses</a></li>
+          <li><b>Causes:</b> <a href="/blog/how-technology-affects-screen-time">How autoplay, feeds and notifications shape use</a></li>
+          <li><b>Alternatives:</b> <a href="/blog/apps-like-one-sec">Apps like one sec, compared</a></li>
+          <li><b>Pause apps:</b> <a href="/blog/app-that-makes-you-pause-before-opening-social-media">Apps that add a pause before social media opens</a></li>
+          <li><b>Ebbly:</b> <a href="/blog/how-pauses-and-daily-limits-work">How the pause and the daily limit work</a></li>
+        </ul>
+        <p><a href="/blog/#screen-time">See all guides in this topic</a></p>
+      </aside>
+      <div class="reader__cta">
+        <h2>See the two choices</h2>
+        <p>See when the Ebbly pause appears and how to continue or step away.</p>
+        <a class="btn btn--lg" href="/#pause">See how it works</a>
+      </div>
+    </article>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__row">
+      <a class="brand" href="/" aria-label="Ebbly home"><svg aria-hidden="true"><use href="#i-logo"/></svg><span>Ebbly</span></a>
+      <nav aria-label="Legal and help">
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/support">Support</a>
+        <a href="/#faq">FAQ</a>
+        <a href="/blog/">Blog</a>
+        <a href="#top">Back to top</a>
+      </nav>
+    </div>
+    <small>© Ebbly. Apple, iPhone and Screen Time are trademarks of Apple Inc.</small>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const btn = document.getElementById('menuBtn');
+  const menu = document.getElementById('menu');
+  const setMenu = (open) => {
+    menu.classList.toggle('open', open);
+    btn.setAttribute('aria-expanded', open);
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  };
+  btn.addEventListener('click', () => setMenu(btn.getAttribute('aria-expanded') !== 'true'));
+  menu.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+  addEventListener('resize', () => { if (innerWidth >= 880) setMenu(false); });
+  addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+})();
+</script>
+</body>
+</html>

@@ -6,8 +6,8 @@
 <title>Ebbly: Screen Time App for iPhone</title>
 <meta name="description" content="A screen time app for iPhone. Choose an app, set a pause interval, then leave it closed or continue when the pause appears. Free for one app. No account.">
 <link rel="canonical" href="https://ebbly.net/">
-<meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#06121C">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#F6F0E6">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
 <meta property="og:type" content="website">
@@ -40,6 +40,8 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
+        {"@type": "Question", "name": "How is this different from Screen Time's Ignore Limit?",
+         "acceptedAnswer": {"@type": "Answer", "text": "Some Screen Time limits may offer an Ignore Limit option; availability depends on the limit and your settings. Ebbly adds a short pause before its own continue option, and you choose Not Now or continue after the countdown ends. It works alongside Screen Time, not instead of it. Apple's Screen Time guide explains the options."}},
         {"@type": "Question", "name": "What happens when the pause appears?",
          "acceptedAnswer": {"@type": "Answer", "text": "During a regular pause, tap Not Now to step away, or tap Open App after the countdown to continue."}},
         {"@type": "Question", "name": "What happens at my daily limit?",
@@ -48,10 +50,14 @@
          "acceptedAnswer": {"@type": "Answer", "text": "No. The pause follows accumulated use of your selected apps while they are monitored; it does not appear before every opening."}},
         {"@type": "Question", "name": "Where is my data stored?",
          "acceptedAnswer": {"@type": "Answer", "text": "On your iPhone. Ebbly has no account or in-app tracking. You can export your local history or delete it in Data & Privacy."}},
+        {"@type": "Question", "name": "Does the pause make me say why I'm opening the app?",
+         "acceptedAnswer": {"@type": "Answer", "text": "Not in the regular pause. With Pro, A Moment Before Opening asks you to pick a reason and take a few slow breaths first. It needs a recent iOS version, and Ebbly shows it only where it is available."}},
         {"@type": "Question", "name": "Does Ebbly use Screen Time?",
          "acceptedAnswer": {"@type": "Answer", "text": "Yes. Ebbly uses Apple's Screen Time access (Family Controls). iOS measures your app use; Ebbly doesn't read it and doesn't send it anywhere. You can revoke access in iOS Settings at any time."}},
+        {"@type": "Question", "name": "Is it really free? Do I need a card?",
+         "acceptedAnswer": {"@type": "Answer", "text": "Free pauses one selected app, with no card and no account. Pro is optional. Before you subscribe or start a trial, the price and renewal date are shown, and you can cancel any time in iOS Settings."}},
         {"@type": "Question", "name": "Is there a Pro version?",
-         "acceptedAnswer": {"@type": "Answer", "text": "Yes. Free pauses one selected app. Pro can apply pauses to all the apps you pick, with optional Growing Pauses, A Moment Before Opening, Tide and Night shield styles, expanded Insights and Sleep connection. Price and billing period are shown in the App Store listing and in the app."}},
+         "acceptedAnswer": {"@type": "Answer", "text": "Yes. Free pauses one selected app. Pro can apply pauses to all the apps you pick, with optional Growing Pauses, A Moment Before Opening, Tide and Night shield styles, expanded Insights and an optional Sleep connection with Apple Health that needs enough usable data. Price and billing period are shown in the App Store listing and in the app."}},
         {"@type": "Question", "name": "Do I need to create an account?",
          "acceptedAnswer": {"@type": "Answer", "text": "No. There is no sign-up, so there is nothing to log in to."}},
         {"@type": "Question", "name": "Can I turn off the Screen Time permission?",
@@ -67,6 +73,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@1,9..144,400&display=swap">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="light.css">
 <link rel="preload" as="image" href="assets/screens/left-closed.webp" type="image/webp">
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -159,7 +166,7 @@
         <ul class="trust">
           <li><svg aria-hidden="true"><use href="#i-check"/></svg>No account</li>
           <li><svg aria-hidden="true"><use href="#i-check"/></svg>Your Ebbly history stays on this iPhone</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Built for iPhone</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Free for one app, no card</li>
         </ul>
       </div>
 
@@ -205,7 +212,7 @@
         <li class="step reveal">
           <span class="step__ic"><svg aria-hidden="true"><use href="#i-breath"/></svg></span>
           <h3>Pause, then choose</h3>
-          <p>When its monitored use reaches that interval, Ebbly shows a pause. Choose Not Now to leave it closed, or continue when the countdown ends.</p>
+          <p>When its monitored use reaches that interval, Ebbly shows a pause. You choose what happens next.</p>
         </li>
       </ol>
       <p class="steps__end reveal">A short pause. Then your choice.</p>
@@ -224,6 +231,7 @@
         <ul class="points">
           <li><svg aria-hidden="true"><use href="#i-clock"/></svg><div><b>A separate daily limit</b><span>When you reach it, your selected apps are blocked until midnight. <a href="#faq">See how limits work.</a></span></div></li>
           <li><svg aria-hidden="true"><use href="#i-check"/></svg><div><b>Left Closed and Continued both count</b><span>Your day and week reviews show how often you chose each.</span></div></li>
+          <li><svg aria-hidden="true"><use href="#i-hand"/></svg><div><b>A pause before you continue</b><span>Some Screen Time limits may offer an Ignore Limit option, depending on the limit and your settings. Ebbly adds a short countdown before its own continue option. With Pro, A Moment Before Opening also asks you for a reason first, on iOS versions that support it.</span></div></li>
         </ul>
       </div>
       <div class="feature__art duo reveal" style="--glow:radial-gradient(circle,#2B3FA8,transparent 70%)">
@@ -261,10 +269,10 @@
             <li>A Moment Before Opening, where your iOS version supports it</li>
             <li>Tide and Night shield styles</li>
             <li>Expanded Insights: Month view, rhythm and weekly recaps</li>
-            <li>Sleep connection with Apple Health</li>
+            <li>Optional Sleep connection with Apple Health, once there is enough usable data</li>
           </ul>
           <!-- TODO(owner): add a price only when it is live on the App Store listing -->
-          <p class="fine">Price and billing period are shown in the App Store listing and in the app.</p>
+          <p class="fine">Free needs no card and no account. Before you subscribe or start a trial, the price and renewal date are shown. Cancel any time in iOS Settings. Price and billing period are also in the App Store listing and in the app.</p>
           <div class="shell-row" aria-hidden="true">
             <svg viewBox="0 0 64 64"><use href="#sh-spiral"/></svg>
             <svg viewBox="0 0 64 64"><use href="#sh-starfish"/></svg>
@@ -281,12 +289,11 @@
     <div class="wrap feature__grid">
       <div class="feature__copy reveal">
         <span class="badge badge--sea">Today &amp; Insights</span>
-        <h2 id="f2-h">Understand your habits</h2>
-        <p>One calm screen shows your rules and how the day is going. Day and week reviews then show your pauses and choices, with patterns instead of grades.</p>
+        <h2 id="f2-h">See your pauses and choices</h2>
+        <p>One screen shows your rules and how the day is going. Day and week reviews show your pauses and choices as patterns.</p>
         <ul class="points">
           <li><svg aria-hidden="true"><use href="#i-clock"/></svg><div><b>Every · Pause · Limit</b><span>Three simple rules decide how often Ebbly steps in and for how long.</span></div></li>
-          <li><svg aria-hidden="true"><use href="#i-chart"/></svg><div><b>Week and month views</b><span>Pauses, choices and your busiest hour, compared with last week.</span></div></li>
-          <li><svg aria-hidden="true"><use href="#i-doc"/></svg><div><b>Week in Review</b><span>A few calm story cards you can tap through, and share if you like.</span></div></li>
+          <li><svg aria-hidden="true"><use href="#i-doc"/></svg><div><b>Week in Review</b><span>A few cards you can tap through: your busiest hour, how many pauses you left closed, and one small thing to try. Share them if you like.</span></div></li>
         </ul>
         <p class="fine">Screens show Example data.</p>
       </div>
@@ -303,33 +310,13 @@
     </div>
   </section>
 
-  <!-- YOUR WEEK STORIES -->
-  <section class="feature" id="week" aria-labelledby="f2b-h">
-    <div class="wrap feature__grid">
-      <div class="feature__copy reveal">
-        <span class="badge badge--indigo">Your Week</span>
-        <h2 id="f2b-h">A week in a few quiet cards</h2>
-        <p>Tap through your week like a short story: your busiest hour, how many pauses you left closed, and one small thing to try next.</p>
-        <ul class="points">
-          <li><svg aria-hidden="true"><use href="#i-clock"/></svg><div><b>Busiest hour</b><span>See when pauses show up most, so you know when you need them.</span></div></li>
-          <li><svg aria-hidden="true"><use href="#i-doc"/></svg><div><b>One thing to try</b><span>A single gentle suggestion, such as keeping your rules for another week.</span></div></li>
-        </ul>
-        <p class="fine">Screens show Example data.</p>
-      </div>
-      <div class="feature__art duo reveal" style="--glow:radial-gradient(circle,#2A3A7A,transparent 70%)">
-        <div class="phone"><img src="assets/screens/busiest-hour.webp" width="690" height="1500" loading="lazy" alt="Your Week story card: Busiest Hour 22:00 to 23:00, with 12 pauses shown in that hour."></div>
-        <div class="phone"><img src="assets/screens/one-thing.webp" width="690" height="1500" loading="lazy" alt="Your Week story card: One Thing To Try, keep your rules as they are for another week, with a Keep Rules button."></div>
-      </div>
-    </div>
-  </section>
-
   <!-- BUILD HEALTHIER ROUTINES -->
   <section class="routines" aria-labelledby="rt-h">
     <div class="wrap">
       <div class="routines__head reveal">
         <span class="badge badge--coral">Routines</span>
-        <h2 id="rt-h">Build healthier routines</h2>
-        <p>Small wins you can collect by day, and a calmer way to end the night.</p>
+        <h2 id="rt-h">Streaks by day, longer pauses at night</h2>
+        <p>Counted days earn shells. Bedtime Mode makes pauses longer after dark.</p>
       </div>
       <div class="rcards">
         <article class="rcard reveal" style="--rglow:rgba(238,148,105,.2)">
@@ -462,19 +449,9 @@
       </div>
 
       <div class="safe-grid">
-        <article class="sc reveal"><span class="sc__ic"><svg aria-hidden="true"><use href="#i-user"/></svg></span><div><h3>No account</h3><p>Open the app and start. There is nothing to register, so no login to protect or forget.</p></div></article>
         <article class="sc reveal"><span class="sc__ic"><svg aria-hidden="true"><use href="#i-phone"/></svg></span><div><h3>Stored on your iPhone</h3><p>Your rules, pauses, choices and reviews are kept on your device. Export them or delete them in Data &amp; Privacy.</p></div></article>
         <article class="sc reveal"><span class="sc__ic"><svg aria-hidden="true"><use href="#i-shield"/></svg></span><div><h3>You hold the permission</h3><p>Ebbly uses Apple’s Screen Time access. iOS measures your app use; Ebbly doesn’t read it and doesn’t send it anywhere. Revoke access in iOS Settings at any time.</p></div></article>
         <article class="sc reveal"><span class="sc__ic"><svg aria-hidden="true"><use href="#i-doc"/></svg></span><div><h3>Plain-language policy</h3><p>Read exactly what Ebbly does in the <a href="/privacy">Privacy Policy</a>, or ask us on the <a href="/support">Support page</a>.</p></div></article>
-      </div>
-
-      <div class="perm reveal">
-        <h3>What Ebbly asks for</h3>
-        <ol>
-          <li><div><b>Allow Screen Time</b><span>One Apple permission (Screen Time access), so Ebbly can pause the apps you pick.</span></div></li>
-          <li><div><b>Choose your apps</b><span>Only the apps you pick get a pause. Edit the list any time.</span></div></li>
-          <li><div><b>Change your mind</b><span>Switch pausing off in the app, or change the permission in iOS Settings.</span></div></li>
-        </ol>
       </div>
     </div>
   </section>
@@ -510,12 +487,15 @@
     <div class="wrap">
       <h2 id="faq-h" class="reveal">Frequently asked questions</h2>
       <div class="faq__list">
+        <details class="reveal"><summary>How is this different from Screen Time’s Ignore Limit?</summary><p>Some Screen Time limits may offer an Ignore Limit option; availability depends on the limit and your settings. Ebbly adds a short pause before its own continue option, and you choose Not Now or continue after the countdown ends. It works alongside Screen Time, not instead of it. <a href="https://support.apple.com/guide/iphone/set-schedules-with-screen-time-iphb0c7313c9/ios">Apple’s Screen Time guide</a> explains the options.</p></details>
         <details class="reveal"><summary>What happens when the pause appears?</summary><p>During a regular pause, tap Not Now to step away, or tap Open App after the countdown to continue.</p></details>
         <details class="reveal"><summary>What happens at my daily limit?</summary><p>The daily limit blocks access to your selected apps until midnight. If you can still raise the Daily Limit, change it and tap Apply Changes on Today.</p></details>
         <details class="reveal"><summary>Does the pause appear every time I open an app?</summary><p>No. The pause follows accumulated use of your selected apps while they are monitored; it does not appear before every opening.</p></details>
         <details class="reveal"><summary>Where is my data stored?</summary><p>On your iPhone. Ebbly has no account or in-app tracking. You can export your local history or delete it in Data &amp; Privacy. See the <a href="/privacy">Privacy Policy</a>.</p></details>
+        <details class="reveal"><summary>Does the pause make me say why I’m opening the app?</summary><p>Not in the regular pause. With Pro, A Moment Before Opening asks you to pick a reason and take a few slow breaths first. It needs a recent iOS version, and Ebbly shows it only where it is available.</p></details>
         <details class="reveal"><summary>Does Ebbly use Screen Time?</summary><p>Yes. Ebbly uses Apple’s Screen Time access (Family Controls). iOS measures your app use; Ebbly doesn’t read it and doesn’t send it anywhere. You can revoke access in iOS Settings at any time.</p></details>
-        <details class="reveal"><summary>Is there a Pro version?</summary><p>Yes. Free pauses one selected app. Pro can apply pauses to all the apps you pick, with optional Growing Pauses, A Moment Before Opening, Tide and Night shield styles, expanded Insights and Sleep connection. Price and billing period are shown in the App Store listing and in the app.</p></details>
+        <details class="reveal"><summary>Is it really free? Do I need a card?</summary><p>Free pauses one selected app, with no card and no account. Pro is optional. Before you subscribe or start a trial, the price and renewal date are shown, and you can cancel any time in iOS Settings.</p></details>
+        <details class="reveal"><summary>Is there a Pro version?</summary><p>Yes. Free pauses one selected app. Pro can apply pauses to all the apps you pick, with optional Growing Pauses, A Moment Before Opening, Tide and Night shield styles, expanded Insights and an optional Sleep connection with Apple Health that needs enough usable data. Price and billing period are shown in the App Store listing and in the app.</p></details>
         <details class="reveal"><summary>Do I need to create an account?</summary><p>No. There is no sign-up, so there is nothing to log in to.</p></details>
         <details class="reveal"><summary>Can I turn off the Screen Time permission?</summary><p>Yes. You can change it in iOS Settings at any time. Without it, Ebbly cannot notice when your chosen apps are in use.</p></details>
         <details class="reveal"><summary>How do I cancel?</summary><p>If you subscribe, manage or cancel it in iOS: Settings, your name, Subscriptions.</p></details>
@@ -562,7 +542,7 @@
         <a href="#top">Back to top</a>
       </nav>
     </div>
-    <small>© Ebbly. App screens show sample data. Apple, iPhone and Screen Time are trademarks of Apple Inc.</small>
+    <small>© Ebbly. App screens show sample data. Ebbly is a screen-time pause app for iPhone and is not affiliated with other apps that share the name. Apple, iPhone and Screen Time are trademarks of Apple Inc.</small>
   </div>
 </footer>
 

@@ -128,28 +128,72 @@
       <img class="art-hero" src="/assets/blog/a4-hero.png" alt="Title card: iPhone Screen Time limits versus session friction, next to an Ebbly pause intro screen" width="1200" height="630">
 
       <div class="prose">
-        <p>Many iPhone users set a strict daily limit, then bypass it the first time it gets in the way. Some limits offer an Ignore Limit option, depending on the limit and your settings. The tools are not equal. Each one answers a different question, and knowing which is which helps you pick the right one.</p>
+        <p>Many iPhone users set a strict daily limit, then bypass it the first time it gets in the way. Some limit screens offer an ignore option, depending on the limit and your settings. The tools are not equal. Each one answers a different question, and knowing which is which helps you pick the right one.</p>
         <h2>Three controls compared</h2>
         <div class="tbl"><table><thead><tr><th scope="col">Control</th><th scope="col">What it does</th><th scope="col">Best for</th><th scope="col">Common failure</th></tr></thead><tbody><tr><td><strong>App Limits</strong> (Screen Time)</td><td>Caps total minutes per day</td><td>Total daily use</td><td>Ignores <em>when</em> you scroll, and is easy to bypass</td></tr><tr><td><strong>Downtime</strong></td><td>Blocks apps during set hours</td><td>Protecting sleep or work</td><td>Feels rigid, so people switch it off</td></tr><tr><td><strong>Session friction</strong> (such as Ebbly)</td><td>Pauses you after continuous use</td><td>Breaking automatic scrolling</td><td>Needs setup and commitment</td></tr></tbody></table></div>
         <h2>What iOS gives you</h2>
         <p>Open <strong>Settings &gt; Screen Time</strong>:</p>
         <ul><li><strong>App Limits</strong> set a daily allowance for a category or app. When time runs out, a screen blocks it. Depending on the limit and your settings, that screen may offer options such as “Ignore Limit” or “One More Minute”.</li><li><strong>Downtime</strong> blocks apps during set hours. <strong>Always Allowed</strong> keeps Phone, Messages and Maps available.</li><li><strong>Content &amp; Privacy Restrictions</strong> are the main parental controls. They use a separate passcode.</li></ul>
+
+        <h2>Why a daily total misses the moment</h2>
+        <p>A daily total answers how much you used the phone. It does not interrupt the fifteenth open of the afternoon, which is where most drift happens. Hunt Allcott, Matthew Gentzkow and Lena Song found that people who could set limits on their future screen time used their phones substantially less, which suggests that rules chosen in advance help against later impulses. The lesson is not that totals are useless. It is that a total works best when it is paired with something that stops a session in progress.</p>
+
         <h2>Where session friction fits</h2>
         <p>Daily limits ask how much. Downtime asks when. Session friction asks how long you have been scrolling right now.</p>
         <p>Infinite scroll removes natural stopping points. A friction tool brings one back. After a set interval of use, a pause screen appears. In Ebbly, you pick Not Now to leave the app closed, or Continue to keep going on purpose. Ebbly uses Apple’s Screen Time API (FamilyControls, ManagedSettings and DeviceActivity). It also has a separate daily limit that resets at local midnight, and it keeps your decisions in daily, weekly and monthly reviews.</p>
         <figure><img src="/assets/blog/a4-ebbly-screens.png" alt="Five Ebbly iPhone screens: pause intro, Left Closed, Insights, Sleep with Bedtime Mode, and Week in review" width="1300" height="780" loading="lazy"><figcaption>Ebbly screens: the pause, the choice and the reviews.</figcaption></figure>
         <p class="disclose">Disclosure: Ebbly is our app, so weigh this section with that in mind.</p>
+
+        <h2>What the friction studies found</h2>
+        <p>Research on friction is mostly recent and mostly on specific apps, so it is worth reading the results with care. A 2023 PNAS study of one sec, an app that places a pause before chosen apps, found that the option to dismiss the prompt was the most effective element, and that the delay also contributed. A separate 2023 study of 112 adults found that switching the screen to grayscale produced a significant, immediate drop in use, while setting a time goal produced a smaller and more gradual one. A trial by Olson and colleagues with 70 adults found that a nudge reduced problematic smartphone use and screen time, and improved sleep quality, compared with a monitoring-only control. Together, these point toward interruptions at the moment of use, not only totals.</p>
+
+        <h2>Downtime for sleep, friction for loops</h2>
+        <p>Downtime is the better fit for a fixed window, because sleep is tied to clock time. Research on adolescents found that limiting screen use in the evening was associated with longer sleep and better daytime alertness. A 2024 study of youth in <em>JAMA Pediatrics</em> found that two hours of screen use before bed was not linked to most sleep measures, but using screens in bed was linked to delayed sleep onset and less sleep. That suggests the window should cover the time you are actually in bed, not only the time before you turn off the light.</p>
+        <p>Session friction is better for the daytime loops that Downtime does not reach. A pause does not decide your schedule. It asks whether this particular session still makes sense.</p>
+
+        <h2>Where App Limits still helps</h2>
+        <p>App Limits are not useless. They are easy to read, they give you a number to track, and they suit apps you use in short, regular bursts, such as a shopping app or a mail client. A total is also a useful check at the end of the week, because it shows which apps took the most time overall. Use the total as a summary and the pause as the interruption.</p>
+
+        <h2>How to combine them</h2>
+        <ol>
+          <li><strong>Set one total</strong> with App Limits for the apps that take the most time.</li>
+          <li><strong>Set a Downtime window</strong> that covers the hours you are in bed, not only the last half hour.</li>
+          <li><strong>Add a pause</strong> to the apps where you lose track of time during the day.</li>
+        </ol>
+        <p>Test the setup on a bad day. If a single tap on an ignore screen undoes the whole plan, the limit is decorative, and a pause that you must actively choose to bypass may serve you better.</p>
+
+        <h2>Common setup mistakes</h2>
+        <ul>
+          <li><strong>Setting the total too high.</strong> A limit that you raise every week is a suggestion, not a boundary.</li>
+          <li><strong>Covering only one app.</strong> If the loop moves to a different app, the total will look fine while the habit stays the same.</li>
+          <li><strong>Forgetting the bedroom.</strong> A Downtime window that ends before you actually go to sleep leaves the most important hour open.</li>
+          <li><strong>Judging after one day.</strong> Give any setup at least two weeks before you decide it has failed.</li>
+        </ul>
+
         <h2>Check privacy before you install</h2>
         <p>Before adding any wellbeing app that uses Screen Time, check that it:</p>
         <ul><li>keeps your usage data on your device</li><li>does not require an account</li><li>lets you export or delete your own data</li><li>does not read message text, browsing history or app content</li></ul>
         <p>Ebbly stores data on your device, needs no account, and lets you export or delete your data. Its <a href="/privacy">privacy policy</a> has the details.</p>
-        <p>Use Downtime to protect your sleep window and session friction to interrupt scrolling loops inside the hours you stay awake.</p>
 
-        <h2>Related reading</h2>
-        <ul><li><a href="/blog/stop-scrolling-before-bed-iphone">How to stop scrolling before bed on iPhone in seven nights</a></li><li><a href="/blog/teen-phone-boundaries-10pm">How to set a 10 p.m. phone boundary for your teen</a></li><li><a href="/blog/how-pauses-and-daily-limits-work">How pauses and daily limits work in Ebbly</a></li><li><a href="/blog/technology-to-reduce-screen-time">Technology to reduce screen time that actually works</a></li></ul>
+        <h2>What this comparison cannot show</h2>
+        <p>No study in the sources checked compared App Limits, Downtime and a pause head to head in the same group of people. The evidence above comes from separate studies with different designs and small samples. Treat it as a reason to test a setup for two weeks, not as proof that one tool beats another.</p>
 
         <h2>Common questions</h2>
-        <div class="qa"><details><summary>Can you bypass iPhone Screen Time limits?</summary><p>Yes, with one tap on most App Limits screens.</p></details><details><summary>What is session friction?</summary><p>A pause that appears after continuous app use.</p></details><details><summary>Is Downtime or App Limits better for sleep?</summary><p>Downtime, because it works by time of day.</p></details></div>
+        <div class="qa"><details><summary>Can you bypass iPhone Screen Time limits?</summary><p>Yes. Depending on the limit, one tap on an ignore or extension option may be enough, which is why a total alone is easy to get around.</p></details><details><summary>What is session friction?</summary><p>A pause that appears after continuous app use, so you decide whether to keep going.</p></details><details><summary>Is Downtime or App Limits better for sleep?</summary><p>Downtime, because it works by time of day, and sleep follows the clock more closely than a daily total does.</p></details></div>
+
+        <h2>Related reading</h2>
+        <ul><li><a href="/blog/how-pauses-and-daily-limits-work">How pauses and daily limits work in Ebbly</a></li><li><a href="/blog/stop-scrolling-before-bed-iphone">How to stop scrolling before bed on iPhone in seven nights</a></li><li><a href="/blog/teen-phone-boundaries-10pm">How to set a 10 p.m. phone boundary for your teen</a></li></ul>
+        <h3>Sources checked</h3>
+        <p>Checked in December 2026. Items marked “link not confirmed” could not be matched to a public page during this check, so no link is given.</p>
+        <ul>
+<li>Allcott, Gentzkow and Song, “Digital Addiction,” <em>American Economic Review</em>, 2022, 112(7): 2424–63. <a href="https://www.aeaweb.org/doi/10.1257/aer.20210867">aeaweb.org/doi/10.1257/aer.20210867</a></li>
+<li>Grüning, Riedel and Lorenz-Spreen, “Directing smartphone use through the self-nudge app one sec,” <em>PNAS</em>, 2023. <a href="https://doi.org/10.1073/pnas.2213114120">doi.org/10.1073/pnas.2213114120</a></li>
+<li>“Digital Strategies for Screen Time Reduction,” <em>Cyberpsychology, Behavior, and Social Networking</em>, 2023, 26(1): 42–49. <a href="https://pubmed.ncbi.nlm.nih.gov/36577008/">pubmed.ncbi.nlm.nih.gov/36577008</a></li>
+<li>Olson et al., nudge trial on problematic smartphone use and sleep quality, PubMed Central. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9112639/">PMC9112639</a></li>
+<li>Perrault et al., “Reducing the use of screen electronic devices in the evening is associated with improved sleep and daytime vigilance in adolescents,” <em>Sleep</em>, 2019. <a href="https://doi.org/10.1093/sleep/zsz125">doi.org/10.1093/sleep/zsz125</a></li>
+<li>Brosnan et al., “Screen Use at Bedtime and Sleep Duration and Quality Among Youths,” <em>JAMA Pediatrics</em>, 2024. <a href="https://doi.org/10.1001/jamapediatrics.2024.2914">doi.org/10.1001/jamapediatrics.2024.2914</a></li>
+        </ul>
+      
       </div>
 
       <aside class="related-guides" aria-labelledby="rg-h">

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="t d">
+  <title id="t">Ebbly: a short pause, then your choice</title>
+  <desc id="d">Ebbly breathing screen with Not Now and Continue buttons next to the headline A short pause. Then your choice.</desc>
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#123560"/><stop offset="1" stop-color="#0A2038"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#F5EBDA"/>
+  <path d="M0 520C160 470 320 570 520 520S860 470 1200 540V630H0Z" fill="#D6E8E0"/>
+  <path d="M0 575C200 540 380 610 600 570S980 540 1200 590V630H0Z" fill="#BBD8CD" opacity=".8"/>
+
+  <g font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif">
+    <rect x="72" y="72" width="56" height="56" rx="13" fill="#15496B"/>
+    <path d="M82 108c7-9 12 7 19-2s12 7 19-2" fill="none" stroke="#F5EBDA" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="100" cy="92" r="5.5" fill="#F5EBDA"/>
+    <text x="144" y="112" font-size="38" font-weight="700" fill="#15496B">Ebbly</text>
+    <text x="72" y="262" font-size="84" font-weight="700" fill="#15496B" letter-spacing="-2">A short pause.</text>
+    <text x="72" y="352" font-size="84" font-weight="700" fill="#15496B" letter-spacing="-2">Then your choice.</text>
+    <text x="72" y="420" font-size="32" fill="#10324A">Not Now or Continue. No account.</text>
+  </g>
+
+  <g transform="translate(820 50)">
+    <rect width="290" height="540" rx="46" fill="#0C3450"/>
+    <rect x="12" y="12" width="266" height="516" rx="36" fill="url(#n)"/>
+    <g font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" text-anchor="middle" fill="#F5EBDA">
+      <text x="145" y="120" font-size="13" letter-spacing="3" opacity=".85">EBBLY</text>
+      <text x="145" y="160" font-size="34" font-weight="700">Take a Breath</text>
+      <text x="145" y="190" font-size="15" opacity=".9">Keep breathing as long as you like.</text>
+      <circle cx="145" cy="280" r="62" fill="#6FB3A6" opacity=".22"/>
+      <circle cx="145" cy="280" r="46" fill="#1B4A6B"/>
+      <circle cx="145" cy="280" r="26" fill="#E6C7A1"/>
+      <path d="M145 280a3 3 0 1 1 6 0 8 8 0 1 1-16 0 13 13 0 1 1 26 0" fill="none" stroke="#B58A5A" stroke-width="3" stroke-linecap="round"/>
+      <rect x="36" y="398" width="218" height="54" rx="27" fill="#F5EBDA"/>
+      <text x="145" y="432" font-size="19" font-weight="700" fill="#0C3450">Not Now</text>
+      <rect x="38" y="466" width="214" height="50" rx="25" fill="none" stroke="#F5EBDA" stroke-opacity=".45" stroke-width="3"/>
+      <text x="145" y="498" font-size="19" font-weight="700" fill-opacity=".8">Continue</text>
+    </g>
+  </g>
+</svg>

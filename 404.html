@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Page not found | Ebbly</title>
+<meta name="description" content="This page could not be found. Go back to the Ebbly home page or browse the blog.">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#F6F0E6">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@1,9..144,400&display=swap">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/light.css">
+</head>
+<body id="top">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-logo" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#15496B"/><path d="M10 40c8-10 14 8 22-2s14 8 22-2" fill="none" stroke="#F5EBDA" stroke-width="5" stroke-linecap="round"/><circle cx="32" cy="22" r="6" fill="#E7C98B"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m0 0-6-6m6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="sh-glass" viewBox="0 0 64 64"><path d="M12 36C8 20 24 8 40 13 55 19 57 40 45 51 32 59 17 53 12 36Z" fill="#9CC9B8"/><path d="M22 22C27 17 35 17 40 20" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity=".6"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top is-scrolled" id="nav">
+  <div class="top__bar">
+    <a class="brand" href="/" aria-label="Ebbly home">
+      <svg aria-hidden="true"><use href="#i-logo"/></svg>
+      <span>Ebbly</span>
+    </a>
+    <nav class="top__nav" aria-label="Sections">
+      <a href="/#how">How it works</a>
+      <a href="/#pause">The pause</a>
+      <a href="/#choices">Choices</a>
+      <a href="/#privacy">Privacy</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/blog/">Blog</a>
+    </nav>
+    <a class="btn btn--sm" href="/#pause">See how it works</a>
+    <button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+      <svg class="i-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <svg class="i-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+    </button>
+  </div>
+  <nav class="menu" id="menu" aria-label="Menu">
+    <a href="/#how">How it works</a>
+    <a href="/#pause">The pause</a>
+    <a href="/#choices">See your choices</a>
+    <a href="/#privacy">Privacy &amp; safety</a>
+    <a href="/#faq">FAQ</a>
+    <a href="/blog/">Blog</a>
+  </nav>
+</header>
+
+<main id="main" class="page-main">
+  <div class="ambient" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="blog-page__head">
+      <span class="badge badge--sea">404</span>
+      <h1>This page is not here</h1>
+      <p>The link may be old or mistyped. Start from the home page, or browse the blog for guides on screen time, scrolling and sleep.</p>
+      <p><a class="btn btn--lg" href="/">Go to the Ebbly home page</a></p>
+      <p><a class="see" href="/blog/">Browse the blog</a></p>
+    </div>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__row">
+      <a class="brand" href="/" aria-label="Ebbly home"><svg aria-hidden="true"><use href="#i-logo"/></svg><span>Ebbly</span></a>
+      <nav aria-label="Legal and help">
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/support">Support</a>
+        <a href="/#faq">FAQ</a>
+        <a href="/blog/">Blog</a>
+        <a href="#top">Back to top</a>
+      </nav>
+    </div>
+    <small>© Ebbly. Apple, iPhone and Screen Time are trademarks of Apple Inc.</small>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const btn = document.getElementById('menuBtn');
+  const menu = document.getElementById('menu');
+  const setMenu = (open) => {
+    menu.classList.toggle('open', open);
+    btn.setAttribute('aria-expanded', open);
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  };
+  btn.addEventListener('click', () => setMenu(btn.getAttribute('aria-expanded') !== 'true'));
+  menu.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+  addEventListener('resize', () => { if (innerWidth >= 880) setMenu(false); });
+  addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+})();
+</script>
+</body>
+</html>

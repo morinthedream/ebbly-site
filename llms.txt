@@ -1,0 +1,61 @@
+# Ebbly
+
+> Ebbly is an iPhone app that shows a short pause when monitored use reaches your chosen interval. You choose an app and a pause interval. When the pause appears, you can leave the app closed or continue. The Ebbly blog explains the research on doomscrolling, screen time limits, teens, phones and sleep, with sources and with limits of the evidence stated.
+
+Note: Ebbly is made by the site owner, and the articles mention it. Articles say "linked to" for observational research.
+
+## Main pages
+- [Ebbly for iPhone](https://ebbly.net/): what the app does and how the pause works
+- [Blog index](https://ebbly.net/blog/): all articles
+- [How pauses and daily limits work in Ebbly](https://ebbly.net/blog/how-pauses-and-daily-limits-work)
+- [Support](https://ebbly.net/support)
+- [Privacy Policy](https://ebbly.net/privacy)
+
+## Research guides
+- [Why screen time limits don't work and what helps](https://ebbly.net/blog/screen-time-limits-dont-work)
+- [Why you can't stop scrolling and how feeds work](https://ebbly.net/blog/why-you-cant-stop-scrolling)
+- [Teens, phones and sleep: what the research says](https://ebbly.net/blog/teens-phones-sleep-research)
+- [Doomscrolling, anxiety and sleep: the evidence](https://ebbly.net/blog/doomscrolling-anxiety-sleep)
+
+## Doomscrolling
+- [What is doomscrolling and how to stop it](https://ebbly.net/blog/what-is-doomscrolling)
+- [Is doomscrolling an addiction? What research shows](https://ebbly.net/blog/is-doomscrolling-an-addiction)
+- [Doomscrolling and dopamine: what the research shows](https://ebbly.net/blog/doomscrolling-and-dopamine)
+- [Is doomscrolling bad for your brain? What research shows](https://ebbly.net/blog/is-doomscrolling-bad-for-your-brain)
+- [Doomscrolling and attention span: what studies show](https://ebbly.net/blog/doomscrolling-and-attention-span)
+- [Doomscrolling and ADHD: what the research shows](https://ebbly.net/blog/doomscrolling-and-adhd)
+- [Doomscrolling and depression: which comes first?](https://ebbly.net/blog/doomscrolling-and-depression)
+- [Doomscrolling vs mindless scrolling and how to fix each](https://ebbly.net/blog/doomscrolling-vs-mindless-scrolling)
+- [How to stop doomscrolling in the morning](https://ebbly.net/blog/how-to-stop-doomscrolling-in-the-morning)
+- [How to stop doomscrolling the news: a practical plan](https://ebbly.net/blog/how-to-stop-doomscrolling-the-news)
+
+## How to stop scrolling on specific apps
+- [How to stop scrolling on TikTok (iPhone, Android)](https://ebbly.net/blog/how-to-stop-scrolling-on-tiktok)
+- [How to stop scrolling on Instagram (iPhone, Android)](https://ebbly.net/blog/how-to-stop-scrolling-on-instagram)
+- [How to stop scrolling on YouTube Shorts](https://ebbly.net/blog/how-to-stop-scrolling-on-youtube-shorts)
+- [How to stop scrolling on Reddit (iPhone, Android)](https://ebbly.net/blog/how-to-stop-scrolling-on-reddit)
+- [How to stop scrolling on Facebook (iPhone, Android)](https://ebbly.net/blog/how-to-stop-scrolling-on-facebook)
+
+## iPhone, sleep and teens
+- [iPhone Screen Time limit not working? 6 fixes](https://ebbly.net/blog/iphone-screen-time-limit-not-working)
+- [How to stop scrolling before bed on iPhone](https://ebbly.net/blog/stop-scrolling-before-bed-iphone)
+
+## Other
+- [Phone addiction symptoms researchers list](https://ebbly.net/blog/phone-addiction-symptoms)
+- [Distracted walking statistics and what the data shows](https://ebbly.net/blog/distracted-walking-statistics)
+- [Technology to reduce screen time: what the evidence says](https://ebbly.net/blog/technology-to-reduce-screen-time)
+- [How app design affects screen time: what research shows](https://ebbly.net/blog/how-technology-affects-screen-time)
+- [App that makes you pause before opening social media](https://ebbly.net/blog/app-that-makes-you-pause-before-opening-social-media)
+
+## Tools and practical guides
+- [Screen time calculator](https://ebbly.net/tools/calculator)
+- [What kind of scroller are you?](https://ebbly.net/tools/quiz)
+- [Bedtime planner](https://ebbly.net/tools/bedtime)
+- [Screen time goal planner](https://ebbly.net/tools/goal)
+- [What to do instead of scrolling](https://ebbly.net/tools/ideas)
+- [7 days of calmer scrolling](https://ebbly.net/tools/challenge)
+- [Why a five-minute phone break turns into half an hour](https://ebbly.net/blog/five-minute-phone-break)
+- [How to stop procrastinating on your phone](https://ebbly.net/blog/phone-procrastination)
+- [How to stop checking your phone while working](https://ebbly.net/blog/stop-checking-phone-at-work)
+- [Why your phone keeps making you late](https://ebbly.net/blog/phone-makes-you-late)
+- [What to do instead of scrolling before bed](https://ebbly.net/blog/what-to-do-instead-of-scrolling-before-bed)

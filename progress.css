@@ -1,0 +1,64 @@
+.week-view{background:#f3ecdf;overflow:hidden}
+.week-inner,.routines{max-width:1290px;margin:auto;padding:0 6%}
+.week-inner{display:grid;grid-template-columns:48% 47%;gap:5%;align-items:center}
+.story{padding:76px 0}
+.story h2,.routines h2{font-size:clamp(39px,4vw,60px);text-wrap:balance}
+.kicker{font-size:13px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:#13625f;margin-bottom:19px}
+.fan{position:relative;align-self:stretch;min-height:525px;container-type:inline-size}
+.device{display:block;position:relative;border:solid 6px #1c2832;padding:0;overflow:hidden;border-radius:15% / 7%;background:#f4ede0;color:var(--ink);box-shadow:0 16px 35px #49301924;flex:none}
+.device img{width:100%;height:auto;display:block}
+button.device{cursor:zoom-in}
+button.device:hover{border-color:#117668}
+.fan .device{position:absolute;width:55%;top:calc(50% - 39cqw);right:3%;transform:rotate(5deg)}
+.fan .graph-phone{left:1%;top:calc(50% - 45cqw);transform:rotate(-5deg);height:117cqw;font-size:2.55cqw}
+.island{width:30%;height:4%;border-radius:50px;margin:4% auto 5%;background:#111}
+.graph-body{padding:0 5%}
+.graph-body>b{display:block;text-align:center;margin:0 0 7%}
+.graph-body h3{font-size:3.6cqw;margin:0 0 6%}
+.graph-card{background:#fffaf2;border:1px solid #dedacc;border-radius:3cqw;padding:5%;margin-bottom:5%;font-size:2.45cqw}
+.graph-card span,.graph-card b{display:block;margin-bottom:3%}
+.graph-card b{font-size:3cqw}
+.trend{display:block;width:94%;margin:7% 0}
+.day-picker{display:flex;flex-wrap:wrap;gap:3px;margin:22px 0}
+.day-picker button{background:transparent;color:var(--ink);font-size:14px;padding:4px 10px;min-height:40px}
+.day-picker button[aria-pressed=true]{background:var(--ink);color:white}
+.day-picker button:hover{box-shadow:inset 0 0 0 1px var(--ink)}
+.results,.rewards{display:flex;gap:8%;font-size:14px}
+.results b,.rewards b{display:block;letter-spacing:-.04em;font-size:clamp(28px,3vw,42px);line-height:1.2}
+.results>div:first-child,.rewards b{color:#226a50}
+.results>div:nth-child(2){color:#994523}
+.ratio{height:12px;background:repeating-linear-gradient(120deg,#bc5f37 0 5px,#e6a57b 5px 9px);border-radius:20px;overflow:hidden;margin:16px 0 8px}
+.ratio:before{content:'';display:block;height:100%;width:var(--share,64.5%);background:#2c7050}
+.routines{padding-top:68px;padding-bottom:38px;text-align:center}
+.shell-row{display:flex;gap:10px;justify-content:center;margin:0 auto 15px}
+.shell-row svg{width:48px;height:48px}
+.routines h2{max-width:770px;margin:0 auto 45px}
+.routine-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;text-align:left}
+.routine{background:#f6eee1;border:1px solid #dfdacd;border-radius:28px;padding:7% 7% 0;overflow:hidden;display:flex;flex-direction:column}
+.routine h3{font-size:clamp(25px,2.4vw,33px);margin-bottom:14px}
+.routine p{margin-bottom:22px}
+.night{background:#e2efe9;border-color:#cfdfd8}
+.night a{margin-bottom:22px;font-weight:600}
+.pair,.single{display:flex;justify-content:center;align-items:flex-start;gap:4%;height:clamp(265px,26vw,355px);margin-top:auto}
+.pair .device{width:48%;border-width:5px}
+.single .device{width:62%}
+.rewards{margin-bottom:30px}
+.rewards b{font-size:28px}
+#detail{padding:10px;border-radius:20px;max-height:96dvh}
+#detail img{height:auto;max-height:calc(96dvh - 82px);max-width:85vw;width:auto;margin:8px auto 0;border-radius:14px}
+#detail button{padding:6px 18px;font-size:14px}
+@media(max-width:900px){
+.week-inner{grid-template-columns:1fr;gap:0;max-width:660px}
+.story{grid-row:1;padding:46px 0 0}
+.fan{min-height:0;height:98cqw;width:100%;max-height:535px}
+.fan .device{top:18%}.fan .graph-phone{top:11%}
+.routine-grid{grid-template-columns:1fr;max-width:580px;margin:auto}
+.pair,.single{height:min(56vw,355px)}
+.routines{padding-top:40px}.routines h2{margin-bottom:26px}
+.device,.pair .device{border-width:4px}
+.day-picker{gap:0}.day-picker button{font-size:13px;padding:4px 7px;flex:auto}
+.results,.rewards{gap:5%;justify-content:space-between;font-size:13px}
+}
+.graph-card{padding-right:13%}
+.trend{width:93%}
+@media(min-width:901px) and (max-width:1100px){.fan .device{top:22%}.fan .graph-phone{top:16%}}

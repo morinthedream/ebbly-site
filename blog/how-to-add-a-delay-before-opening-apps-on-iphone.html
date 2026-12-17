@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Add a delay before opening apps on iPhone | Ebbly</title>
+<meta name="description" content="Want a short wait before an app opens? See two ways on iPhone: a Shortcuts automation and a pause app, plus what to expect and what I did not test.">
+<link rel="canonical" href="https://ebbly.net/blog/how-to-add-a-delay-before-opening-apps-on-iphone">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#F6F0E6">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Ebbly">
+<meta property="og:title" content="Add a delay before opening apps on iPhone | Ebbly">
+<meta property="og:description" content="Want a short wait before an app opens? See two ways on iPhone: a Shortcuts automation and a pause app, plus what to expect and what I did not test.">
+<meta property="og:url" content="https://ebbly.net/blog/how-to-add-a-delay-before-opening-apps-on-iphone">
+<meta property="og:image" content="https://ebbly.net/assets/blog/delay-hero.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Add a delay before opening apps on iPhone | Ebbly">
+<meta name="twitter:description" content="Want a short wait before an app opens? See two ways on iPhone: a Shortcuts automation and a pause app, plus what to expect and what I did not test.">
+<meta name="twitter:image" content="https://ebbly.net/assets/blog/delay-hero.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "How to add a delay before opening apps on iPhone",
+  "description": "Want a short wait before an app opens? See two ways on iPhone: a Shortcuts automation and a pause app, plus what to expect and what I did not test.",
+  "datePublished": "2026-12-17",
+  "dateModified": "2026-12-17",
+  "url": "https://ebbly.net/blog/how-to-add-a-delay-before-opening-apps-on-iphone",
+  "author": {
+    "@type": "Organization",
+    "name": "Ebbly"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Ebbly",
+    "url": "https://ebbly.net",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://ebbly.net/assets/logo-512.png"
+    }
+  },
+  "image": "https://ebbly.net/assets/blog/delay-hero.png",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://ebbly.net/blog/how-to-add-a-delay-before-opening-apps-on-iphone"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I add a delay without an app?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Maybe, through a Shortcuts automation, but I have not tested a countdown. Expect extra taps."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does a delay work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For one app in one study, opens fell while people used it. The effect fades and does not last once removed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will it slow my phone?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "I did not test performance. Pause apps use Shortcuts or Screen Time access to run."
+      }
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@1,9..144,400&display=swap">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/blog/article.css">
+<link rel="stylesheet" href="/light.css">
+<script defer src="/launch.js"></script>
+<meta name="apple-itunes-app" content="app-id=6836308021">
+</head>
+<body id="top">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-logo" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#15496B"/><path d="M10 40c8-10 14 8 22-2s14 8 22-2" fill="none" stroke="#F5EBDA" stroke-width="5" stroke-linecap="round"/><circle cx="32" cy="22" r="6" fill="#E7C98B"/></symbol>
+    <symbol id="sh-glass" viewBox="0 0 64 64"><path d="M12 36C8 20 24 8 40 13 55 19 57 40 45 51 32 59 17 53 12 36Z" fill="#9CC9B8"/><path d="M22 22C27 17 35 17 40 20" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity=".6"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top is-scrolled" id="nav">
+  <div class="top__bar">
+    <a class="brand" href="/" aria-label="Ebbly home">
+      <svg aria-hidden="true"><use href="#i-logo"/></svg>
+      <span>Ebbly</span>
+    </a>
+    <nav class="top__nav" aria-label="Sections">
+      <a href="/#how">How it works</a>
+      <a href="/guides/">Guides</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#privacy">Privacy</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/blog/" aria-current="page">Blog</a>
+    </nav>
+    <a class="btn btn--sm" href="/#pause">See how it works</a>
+    <button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+      <svg class="i-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <svg class="i-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+    </button>
+  </div>
+  <nav class="menu" id="menu" aria-label="Menu">
+    <a href="/#how">How it works</a>
+    <a href="/guides/">Guides</a>
+    <a href="/tools/">Free tools</a>
+    <a href="/#privacy">Privacy &amp; safety</a>
+    <a href="/#faq">FAQ</a>
+    <a href="/blog/">Blog</a>
+  </nav>
+</header>
+
+<main id="main" class="page-main">
+  <div class="ambient" aria-hidden="true"></div>
+  <div class="wrap">
+    <article class="article-wrap">
+      <a class="crumb" href="/blog/">← All blog articles</a>
+      <div class="post__meta"><span class="tag">How-to</span> <span aria-hidden="true">·</span> <time datetime="2026-12-17">17 December 2026</time> <span aria-hidden="true">·</span> <span>3 min read</span></div>
+      <h1>How to add a delay before opening apps on iPhone</h1>
+      <p class="reader__lead">Want a short wait before an app opens? See two ways on iPhone: a Shortcuts automation and a pause app, plus what to expect and what I did not test.</p>
+      <img class="art-hero" src="/assets/blog/delay-hero.png" alt="How to add a delay before opening apps on iPhone" width="1200" height="630">
+
+      <div class="prose">
+<p><strong>The short answer.</strong> Apple's Shortcuts can run an automation when an app opens, and a pause app such as one sec or ScreenZen does the delay for you. By default Shortcuts asks you to confirm each run, which adds a tap of its own. I have not tested a countdown inside a Shortcut, so check the steps on your iPhone.</p>
+<p class="disclose"><strong>Disclosure:</strong> I make Ebbly, so one entry below is my own product. I describe it using only what ebbly.net says, I list its limits, and I do not rank it.</p>
+<p>A short wait between the tap and the feed is a form of friction. Here are two ways to set one up on iPhone.</p>
+<h2>Option 1: Shortcuts personal automation</h2>
+<p>Apple's Shortcuts guide says an automation can be triggered by the opening of an app. When it fires, you receive a notification asking you to run it, and you can enable an automation to run without asking. The guide I could read did not give step-by-step setup, so the steps below are my outline and were not tested.</p>
+<ol>
+<li>Open Shortcuts and go to the Automation tab.</li>
+<li>Create a personal automation with the trigger "App", then choose the apps and "Is Opened".</li>
+<li>Add an action that creates the pause, such as a wait or a prompt.</li>
+<li>Decide whether it runs after asking or immediately.</li>
+</ol>
+<p>Expect it to be clunkier than a dedicated app. The default confirmation adds a tap, and I do not know whether a countdown can be built without a helper app.</p>
+<h2>Option 2: a pause app</h2>
+<ul>
+<li><strong>one sec.</strong> Uses Shortcuts automation to show a breathing animation when a chosen app opens. Free for one app, with Pro at $6.99 a month, $19.99 a year or $99.99 for lifetime.</li>
+<li><strong>ScreenZen.</strong> Its App Store listing describes a delay before opening an app, an "is this important" prompt and a wait time that can increase with each open. It is free per its site.</li>
+</ul>
+<p>A 2023 PNAS study of one sec (280 people, six weeks) reported a 57% drop in actual opens, and a 2024 CHI study found the effect fades over time. See <a href="/blog/apps-like-one-sec">apps like one sec compared</a>.</p>
+<h2>A different design</h2>
+<p>A delay at every open catches reflex taps. Ebbly (mine) pauses after your use of a chosen app reaches an interval you set, so it does not delay the first open. I build Ebbly, an iPhone app that adds a short pause before the apps you choose open. None of the studies above tested Ebbly, so treat it as one option among several.</p>
+
+<h2>Related reading</h2>
+<ul><li><a href="/blog/apps-like-one-sec">Apps like one sec compared for iPhone in 2026</a></li><li><a href="/blog/best-apps-to-stop-scrolling-on-iphone">Best apps to stop scrolling on iPhone</a></li><li><a href="/blog/app-that-makes-you-pause-before-opening-social-media">Apps that make you pause before opening social media</a></li><li><a href="/blog/how-to-stop-scrolling-without-blocking-apps-completely">How to stop scrolling without blocking apps completely</a></li></ul>
+
+<h2>Common questions</h2>
+<div class="qa"><details><summary>Can I add a delay without an app?</summary><p>Maybe, through a Shortcuts automation, but I have not tested a countdown. Expect extra taps.</p></details><details><summary>Does a delay work?</summary><p>For one app in one study, opens fell while people used it. The effect fades and does not last once removed.</p></details><details><summary>Will it slow my phone?</summary><p>I did not test performance. Pause apps use Shortcuts or Screen Time access to run.</p></details></div>
+      </div>
+
+      <div class="reader__cta">
+        <h2>Try a stopping point</h2>
+        <p>Pick one app. When your monitored use reaches your interval, close the app or continue after the countdown.</p>
+        <a class="btn btn--lg" data-install href="/#pause">See how Ebbly works</a>
+        <p><a href="/tools/challenge">7 days of calmer scrolling →</a></p>
+      </div>
+    </article>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__row">
+      <a class="brand" href="/" aria-label="Ebbly home"><svg aria-hidden="true"><use href="#i-logo"/></svg><span>Ebbly</span></a>
+      <nav aria-label="Legal and help">
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/support">Support</a>
+        <a href="/#faq">FAQ</a>
+        <a href="/blog/">Blog</a>
+        <a href="#top">Back to top</a>
+      </nav>
+    </div>
+    <small>© Ebbly. Apple, iPhone and Screen Time are trademarks of Apple Inc.</small>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const btn = document.getElementById('menuBtn');
+  const menu = document.getElementById('menu');
+  const setMenu = (open) => {
+    menu.classList.toggle('open', open);
+    btn.setAttribute('aria-expanded', open);
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  };
+  btn.addEventListener('click', () => setMenu(btn.getAttribute('aria-expanded') !== 'true'));
+  menu.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+  addEventListener('resize', () => { if (innerWidth >= 880) setMenu(false); });
+  addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+})();
+</script>
+</body>
+</html>

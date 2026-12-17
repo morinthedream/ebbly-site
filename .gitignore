@@ -1,0 +1,17 @@
+/.happier/uploads/
+
+node_modules
+.wrangler
+
+# internal, not for the public repo
+.DS_Store
+*.md
+!README.md
+SHA256SUMS.txt
+*.zip
+*.bak*
+evidence/
+reddit-growth/
+scripts/
+site.config.json
+transcript-*.txt

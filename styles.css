@@ -696,3 +696,9 @@ html.lock,html.lock body{overflow:hidden}
 .ds-done{display:block;width:100%;text-align:center;padding:.7em;border-radius:99px;background:#F5EBDA;color:#0C3450;font-weight:700}
 .phone .ds--night{align-items:center;text-align:center;justify-content:center}
 .phone .ds--night .ds-brand{align-self:flex-start;text-align:left}
+
+/* Guides block on home */
+.guides{padding:20px 0 40px}
+.guides__list{list-style:none;max-width:680px;margin:26px auto 0;padding:0;display:grid;gap:8px}
+.guides__list a{display:flex;align-items:center;min-height:48px;padding:10px 16px;border:1px solid var(--line);border-radius:14px;color:var(--ink);font-weight:600;text-decoration:none}
+.guides__list a:hover{background:var(--glass)}

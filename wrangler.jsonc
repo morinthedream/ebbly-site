@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "happier-web",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./",
+    "not_found_handling": "404-page"
+  },
+  "routes": [
+    { "pattern": "ebbly.net", "custom_domain": true },
+    { "pattern": "www.ebbly.net", "custom_domain": true }
+  ]
+}

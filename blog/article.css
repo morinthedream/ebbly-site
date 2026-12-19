@@ -73,4 +73,5 @@
 @keyframes vizgrow{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
 @media (prefers-reduced-motion:reduce){.prose .bars .f,.prose .stack span{animation:none}}
 @media (max-width:620px){.prose .bars li,.prose .lane{grid-template-columns:1fr}.prose .twin{grid-template-columns:1fr}.prose .vizflow>i{display:none}.prose .viz{padding:18px 16px 14px}}
+.prose .yn,.prose .lane>b,.prose .stack span{color:#fff}
 /* VIZ-END */

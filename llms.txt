@@ -16,6 +16,10 @@ Note: Ebbly is made by the site owner, and the articles mention it. Articles say
 - [Why you can't stop scrolling and how feeds work](https://ebbly.net/blog/why-you-cant-stop-scrolling)
 - [Teens, phones and sleep: what the research says](https://ebbly.net/blog/teens-phones-sleep-research)
 - [Doomscrolling, anxiety and sleep: the evidence](https://ebbly.net/blog/doomscrolling-anxiety-sleep)
+- [What is brain rot and what does the research say](https://ebbly.net/blog/what-is-brain-rot)
+- [What the Lancet report says about infinite scroll and autoplay](https://ebbly.net/blog/lancet-report-infinite-scroll-autoplay)
+- [Digital detox and Analog January, what the research says](https://ebbly.net/blog/digital-detox-analog-january)
+- [What is popcorn brain and is it the same as ADHD](https://ebbly.net/blog/what-is-popcorn-brain)
 
 ## Doomscrolling
 - [What is doomscrolling and how to stop it](https://ebbly.net/blog/what-is-doomscrolling)
@@ -80,6 +84,7 @@ Note: Ebbly is made by the site owner, and the articles mention it. Articles say
 - [What to do instead of scrolling when you&#x27;re bored](https://ebbly.net/blog/what-to-do-instead-of-scrolling-when-youre-bored)
 - [How to spend less time on your phone without deleting social media](https://ebbly.net/blog/how-to-spend-less-time-on-your-phone-without-deleting-social-media)
 - [How to enjoy a movie without checking your phone](https://ebbly.net/blog/how-to-enjoy-a-movie-without-checking-your-phone)
+- [How to keep a screen time resolution past January](https://ebbly.net/blog/how-to-keep-a-screen-time-resolution)
 
 ## Phones and relationships
 - [What is phubbing and why does it matter](https://ebbly.net/blog/what-is-phubbing-and-why-does-it-matter)
@@ -100,3 +105,5 @@ Note: Ebbly is made by the site owner, and the articles mention it. Articles say
 - [Does grayscale on iPhone reduce screen time](https://ebbly.net/blog/does-grayscale-on-iphone-reduce-screen-time)
 - [How to set up Focus modes to stop scrolling on iPhone](https://ebbly.net/blog/how-to-set-up-focus-modes-to-stop-scrolling-on-iphone)
 - [How to stop autoplay on YouTube and Netflix](https://ebbly.net/blog/how-to-stop-autoplay-on-youtube-and-netflix)
+- [How to check your screen time on iPhone by day and week](https://ebbly.net/blog/how-to-check-screen-time-on-iphone)
+- [Digital Wellbeing vs Screen Time, what each one can do](https://ebbly.net/blog/digital-wellbeing-vs-screen-time)

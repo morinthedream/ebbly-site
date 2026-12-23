@@ -12,6 +12,8 @@ Note: Ebbly is made by the site owner, and the articles mention it. Articles say
 - [Privacy Policy](https://ebbly.net/privacy)
 
 ## Research guides
+- [Why scrolling makes you dizzy or nauseous](https://ebbly.net/blog/why-scrolling-makes-you-dizzy)
+- [What is the average screen time and why estimates differ](https://ebbly.net/blog/average-screen-time)
 - [Why screen time limits don't work and what helps](https://ebbly.net/blog/screen-time-limits-dont-work)
 - [Why you can't stop scrolling and how feeds work](https://ebbly.net/blog/why-you-cant-stop-scrolling)
 - [Teens, phones and sleep: what the research says](https://ebbly.net/blog/teens-phones-sleep-research)
@@ -95,6 +97,7 @@ Note: Ebbly is made by the site owner, and the articles mention it. Articles say
 - [How to build a healthier relationship with your phone](https://ebbly.net/blog/how-to-build-a-healthier-relationship-with-your-phone)
 
 ## Choosing an app or setting
+- [How to turn your iPhone into a dumb phone](https://ebbly.net/blog/how-to-turn-your-iphone-into-a-dumb-phone)
 - [Best apps to stop scrolling on iPhone](https://ebbly.net/blog/best-apps-to-stop-scrolling-on-iphone)
 - [How to stop scrolling without blocking apps completely](https://ebbly.net/blog/how-to-stop-scrolling-without-blocking-apps-completely)
 - [Best screen time apps without a subscription](https://ebbly.net/blog/best-screen-time-apps-without-a-subscription)
